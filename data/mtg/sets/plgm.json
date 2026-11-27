@@ -1,0 +1,4 @@
+{"fields":["display","name","family","set","cn","rarity","treatment","finish","core","tcg","ath","athDate","prev","ck","ckbuy","cm","manapool","tcgUrl","type","colors","scryfallId","finRaw","cnSort"],"rows":[
+["Counterspell | PLGM 1 | Instore | Nonfoil","Counterspell","promo90","PLGM","1","Rare","Instore","Nonfoil",0,44.18,44.18,"2026-11-22",44.18,null,null,29.5,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F48138%3Fpage%3D1","Instant","U","7065deea-6117-47d4-9d72-fc67af5bb483","nonfoil",1],
+["Incinerate | PLGM 2 | Instore | Nonfoil","Incinerate","promo90","PLGM","2","Rare","Instore","Nonfoil",0,12.85,12.85,"2026-11-22",12.85,null,null,4.06,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F21704%3Fpage%3D1","Instant","R","28b0495d-0c3f-4491-8331-4cbabbd6eac5","nonfoil",2]
+]}

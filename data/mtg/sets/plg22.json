@@ -1,0 +1,4 @@
+{"fields":["display","name","family","set","cn","rarity","treatment","finish","core","tcg","ath","athDate","prev","ck","ckbuy","cm","manapool","tcgUrl","type","colors","scryfallId","finRaw","cnSort"],"rows":[
+["Sol Ring | PLG22 1 | Foil","Sol Ring","promo20","PLG22","1","Rare","Regular","Foil",0,6.16,6.16,"2026-11-22",6.01,null,null,3.75,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F278573%3Fpage%3D1","Artifact","C","a0dd17da-9773-4a17-9aa7-4cd8958e1ef8","foil",1],
+["Thought Vessel | PLG22 2 | Bringafriend | Foil","Thought Vessel","promo20","PLG22","2","Rare","Bringafriend","Foil",0,2.48,2.48,"2026-11-22",2.46,null,null,1.26,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F476067%3Fpage%3D1","Artifact","C","cdaa22df-e071-4b2a-aa42-0334ff7bd662","foil",2]
+]}

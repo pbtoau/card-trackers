@@ -1,0 +1,4 @@
+{"fields":["display","name","family","set","cn","rarity","treatment","finish","core","tcg","ath","athDate","prev","ck","ckbuy","cm","manapool","tcgUrl","type","colors","scryfallId","finRaw","cnSort"],"rows":[
+["Chromatic Lantern | PLG25 1 | Foil","Chromatic Lantern","promo20","PLG25","1","Rare","Regular","Foil",0,1.99,2.01,"2026-11-14",2,null,null,0.95,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F622641%3Fpage%3D1","Artifact","C","07a2d789-02ca-4d04-917d-b00a93126718","foil",1],
+["Wastes | PLG25 2 | Full Art | Nonfoil","Wastes","promo20","PLG25","2","Rare","Full Art","Nonfoil",0,6.12,6.12,"2026-11-22",5.86,null,null,2.64,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F629345%3Fpage%3D1","Basic Land","C","643d0ee1-016c-4ea8-b469-3599ae7532e6","nonfoil",2]
+]}

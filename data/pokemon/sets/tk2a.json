@@ -1,0 +1,14 @@
+{"fields":["display","name","set","cn","printed","rarity","variant","varCode","core","tcg","ath","athDate","prev","cm","tcgUrl","img","cardId","cnSort","note","types","dex"],"rows":[
+["Beldum | TK2A 1/12","Beldum","TK2A","1","1/12","","Normal","normal",1,0.37,0.37,"2026-11-22",0.36,0.15,"https://www.tcgplayer.com/product/83786","https://images.pokemontcg.io/tk2a/1.png","tk2a-1",1,"","Psychic",374],
+["Electrike | TK2A 2/12","Electrike","TK2A","2","2/12","","Normal","normal",1,0.4,0.4,"2026-11-22",0.37,0.2,"https://www.tcgplayer.com/product/85136","https://images.pokemontcg.io/tk2a/2.png","tk2a-2",2,"","Lightning",309],
+["Grumpig | TK2A 3/12","Grumpig","TK2A","3","3/12","","Normal","normal",1,0.6,0.6,"2026-11-22",0.6,0.33,"https://www.tcgplayer.com/product/85968","https://images.pokemontcg.io/tk2a/3.png","tk2a-3",3,"","Psychic",326],
+["Meowth | TK2A 4/12","Meowth","TK2A","4","4/12","","Normal","normal",1,0.76,0.76,"2026-11-22",0.76,0.68,"https://www.tcgplayer.com/product/87319","https://images.pokemontcg.io/tk2a/4.png","tk2a-4",4,"","Colorless",52],
+["Metang | TK2A 5/12","Metang","TK2A","5","5/12","","Normal","normal",1,0.86,0.88,"2026-11-17",0.88,0.42,"https://www.tcgplayer.com/product/87376","https://images.pokemontcg.io/tk2a/5.png","tk2a-5",5,"","Psychic",375],
+["Plusle | TK2A 6/12 | Holo","Plusle","TK2A","6","6/12","","Holo","holofoil",1,21.95,22.54,"2026-11-13",21.95,4.26,"https://www.tcgplayer.com/product/88166","https://images.pokemontcg.io/tk2a/6.png","tk2a-6",6,"","Lightning",311],
+["Spoink | TK2A 7/12","Spoink","TK2A","7","7/12","","Normal","normal",1,0.37,0.37,"2026-11-22",0.37,0.25,"https://www.tcgplayer.com/product/89475","https://images.pokemontcg.io/tk2a/7.png","tk2a-7",7,"","Psychic",325],
+["Energy Search | TK2A 8/12","Energy Search","TK2A","8","8/12","","Normal","normal",1,0.41,0.41,"2026-11-22",0.4,null,"https://www.tcgplayer.com/product/85242","https://images.pokemontcg.io/tk2a/8.png","tk2a-8",8,"","",""],
+["Potion | TK2A 9/12","Potion","TK2A","9","9/12","","Normal","normal",1,0.51,0.51,"2026-11-22",0.51,null,"https://www.tcgplayer.com/product/88339","https://images.pokemontcg.io/tk2a/9.png","tk2a-9",9,"","",""],
+["Professor Cozmo's Discovery | TK2A 10/12","Professor Cozmo's Discovery","TK2A","10","10/12","","Normal","normal",1,0.41,0.41,"2026-11-22",0.37,null,"https://www.tcgplayer.com/product/88385","https://images.pokemontcg.io/tk2a/10.png","tk2a-10",10,"","",""],
+["Lightning Energy | TK2A 11/12","Lightning Energy","TK2A","11","11/12","","Normal","normal",1,0.56,0.56,"2026-11-22",0.56,null,"https://www.tcgplayer.com/product/86763","https://images.pokemontcg.io/tk2a/11.png","tk2a-11",11,"","",""],
+["Psychic Energy | TK2A 12/12","Psychic Energy","TK2A","12","12/12","","Normal","normal",1,0.42,0.42,"2026-11-22",0.4,0.16,"https://www.tcgplayer.com/product/88420","https://images.pokemontcg.io/tk2a/12.png","tk2a-12",12,"","",""]
+]}

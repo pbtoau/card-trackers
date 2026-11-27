@@ -1,0 +1,4 @@
+{"fields":["display","name","family","set","cn","rarity","treatment","finish","core","tcg","ath","athDate","prev","ck","ckbuy","cm","manapool","tcgUrl","type","colors","scryfallId","finRaw","cnSort"],"rows":[
+["Shivan Dragon | P9ED 219 | Russian Date Stamped Release | Foil","Shivan Dragon","9ed","P9ED","219","Rare","Russian Date Stamped Release","Foil",0,null,null,"",null,null,null,55.44,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F209013%3Fpage%3D1","Creature — Dragon","R","a7a52f20-4567-4a69-9d27-73dbb71bf3d9","foil",219],
+["Force of Nature | P9ED 242★ | Release | Foil","Force of Nature","9ed","P9ED","242★","Rare","Release","Foil",0,0.93,0.93,"2026-11-22",0.93,null,null,0.41,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F38420%3Fpage%3D1","Creature — Elemental","G","4638a30d-48e9-42cb-bf5f-001b4259391c","foil",242.5]
+]}

@@ -1,0 +1,7178 @@
+{
+ "families": [
+  {
+   "code": "promo20",
+   "name": "Promos 2020s",
+   "released": "2027-01-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "promo",
+   "printings": 463,
+   "coreNames": 51,
+   "sets": [
+    {
+     "code": "PW27",
+     "name": "Wizards Play Network 2027",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "PF27",
+     "name": "MagicFest 2027",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "PL26",
+     "name": "Year of the Horse 2026",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "PW26",
+     "name": "Wizards Play Network 2026",
+     "type": "promo",
+     "count": 45
+    },
+    {
+     "code": "PF26",
+     "name": "MagicFest 2026",
+     "type": "promo",
+     "count": 25
+    },
+    {
+     "code": "PLG25",
+     "name": "Love Your LGS 2025",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "PL25",
+     "name": "Year of the Snake 2025",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PJSC",
+     "name": "Japan Standard Cup",
+     "type": "promo",
+     "count": 4
+    },
+    {
+     "code": "PSPL",
+     "name": "Spotlight Series",
+     "type": "promo",
+     "count": 30
+    },
+    {
+     "code": "PW25",
+     "name": "Wizards Play Network 2025",
+     "type": "promo",
+     "count": 27
+    },
+    {
+     "code": "PF25",
+     "name": "MagicFest 2025",
+     "type": "promo",
+     "count": 25
+    },
+    {
+     "code": "PLG24",
+     "name": "Love Your LGS 2024",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "PCBB",
+     "name": "Cowboy Bebop",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "PL24",
+     "name": "Year of the Dragon 2024",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "PF24",
+     "name": "MagicFest 2024",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "PW24",
+     "name": "Wizards Play Network 2024",
+     "type": "promo",
+     "count": 23
+    },
+    {
+     "code": "PMDA",
+     "name": "Magic × Duel Masters Promos",
+     "type": "promo",
+     "count": 4
+    },
+    {
+     "code": "PF23",
+     "name": "MagicFest 2023",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PL23",
+     "name": "Year of the Rabbit 2023",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PR23",
+     "name": "Regional Championship Qualifiers 2023",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "P23",
+     "name": "Judge Gift Cards 2023",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PW23",
+     "name": "Wizards Play Network 2023",
+     "type": "promo",
+     "count": 14
+    },
+    {
+     "code": "PEWK",
+     "name": "Eternal Weekend",
+     "type": "promo",
+     "count": 16
+    },
+    {
+     "code": "PRCQ",
+     "name": "Regional Championship Qualifiers 2022",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PSVC",
+     "name": "Summer Vacation Promos 2022",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "SCH",
+     "name": "Store Championships",
+     "type": "promo",
+     "count": 82
+    },
+    {
+     "code": "PLG22",
+     "name": "Love Your LGS 2022",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "GDY",
+     "name": "Game Day Promos",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PW22",
+     "name": "Wizards Play Network 2022",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PL22",
+     "name": "Year of the Tiger 2022",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "P22",
+     "name": "Judge Gift Cards 2022",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PLG21",
+     "name": "Love Your LGS 2021",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "PW21",
+     "name": "Wizards Play Network 2021",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PL21",
+     "name": "Year of the Ox 2021",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "PJ21",
+     "name": "Judge Gift Cards 2021",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PLG20",
+     "name": "Love Your LGS 2020",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "J20",
+     "name": "Judge Gift Cards 2020",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PF20",
+     "name": "MagicFest 2020",
+     "type": "promo",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "code": "trk",
+   "name": "Star Trek",
+   "released": "2026-11-13",
+   "icon": "https://svgs.scryfall.io/sets/trk.svg?1794805200",
+   "type": "expansion",
+   "printings": 1976,
+   "coreNames": 311,
+   "sets": [
+    {
+     "code": "TRK",
+     "name": "Star Trek",
+     "type": "expansion",
+     "count": 1052
+    },
+    {
+     "code": "SDS",
+     "name": "Stardates",
+     "type": "masterpiece",
+     "count": 60
+    },
+    {
+     "code": "TRC",
+     "name": "Star Trek Commander",
+     "type": "commander",
+     "count": 864
+    }
+   ]
+  },
+  {
+   "code": "mbc",
+   "name": "Mystery Booster Commander Edition",
+   "released": "2026-10-19",
+   "icon": "https://svgs.scryfall.io/sets/mbc.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 147,
+   "coreNames": 70,
+   "sets": [
+    {
+     "code": "MBC",
+     "name": "Mystery Booster Commander Edition",
+     "type": "draft_innovation",
+     "count": 147
+    }
+   ]
+  },
+  {
+   "code": "fra",
+   "name": "Reality Fracture",
+   "released": "2026-10-02",
+   "icon": "https://svgs.scryfall.io/sets/fra.svg?1794805200",
+   "type": "expansion",
+   "printings": 1148,
+   "coreNames": 285,
+   "sets": [
+    {
+     "code": "FRA",
+     "name": "Reality Fracture",
+     "type": "expansion",
+     "count": 863
+    },
+    {
+     "code": "FRC",
+     "name": "Reality Fracture Commander",
+     "type": "commander",
+     "count": 105
+    },
+    {
+     "code": "PFRA",
+     "name": "Reality Fracture Promos",
+     "type": "promo",
+     "count": 180
+    }
+   ]
+  },
+  {
+   "code": "slz",
+   "name": "The Zeta Set",
+   "released": "2026-09-02",
+   "icon": "https://svgs.scryfall.io/sets/slz.svg?1794805200",
+   "type": "box",
+   "printings": 397,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "SLZ",
+     "name": "The Zeta Set",
+     "type": "box",
+     "count": 397
+    }
+   ]
+  },
+  {
+   "code": "hob",
+   "name": "The Hobbit",
+   "released": "2026-08-14",
+   "icon": "https://svgs.scryfall.io/sets/hob.svg?1794805200",
+   "type": "expansion",
+   "printings": 816,
+   "coreNames": 193,
+   "sets": [
+    {
+     "code": "HOB",
+     "name": "The Hobbit",
+     "type": "expansion",
+     "count": 601
+    },
+    {
+     "code": "HOC",
+     "name": "The Hobbit Eternal",
+     "type": "eternal",
+     "count": 215
+    }
+   ]
+  },
+  {
+   "code": "msh",
+   "name": "Marvel Super Heroes",
+   "released": "2026-06-26",
+   "icon": "https://svgs.scryfall.io/sets/msh.svg?1794805200",
+   "type": "expansion",
+   "printings": 2285,
+   "coreNames": 281,
+   "sets": [
+    {
+     "code": "MSH",
+     "name": "Marvel Super Heroes",
+     "type": "expansion",
+     "count": 865
+    },
+    {
+     "code": "MSC",
+     "name": "Marvel Super Heroes Commander",
+     "type": "commander",
+     "count": 1420
+    }
+   ]
+  },
+  {
+   "code": "sos",
+   "name": "Secrets of Strixhaven",
+   "released": "2026-04-24",
+   "icon": "https://svgs.scryfall.io/sets/sos.svg?1794805200",
+   "type": "expansion",
+   "printings": 1590,
+   "coreNames": 271,
+   "sets": [
+    {
+     "code": "SOS",
+     "name": "Secrets of Strixhaven",
+     "type": "expansion",
+     "count": 734
+    },
+    {
+     "code": "PSOS",
+     "name": "Secrets of Strixhaven Promos",
+     "type": "promo",
+     "count": 160
+    },
+    {
+     "code": "SOA",
+     "name": "Secrets of Strixhaven Mystical Archive",
+     "type": "masterpiece",
+     "count": 260
+    },
+    {
+     "code": "SOC",
+     "name": "Secrets of Strixhaven Commander",
+     "type": "commander",
+     "count": 436
+    }
+   ]
+  },
+  {
+   "code": "tmt",
+   "name": "Teenage Mutant Ninja Turtles",
+   "released": "2026-03-06",
+   "icon": "https://svgs.scryfall.io/sets/tmt.svg?1794805200",
+   "type": "expansion",
+   "printings": 859,
+   "coreNames": 195,
+   "sets": [
+    {
+     "code": "TMT",
+     "name": "Teenage Mutant Ninja Turtles",
+     "type": "expansion",
+     "count": 605
+    },
+    {
+     "code": "PZA",
+     "name": "Teenage Mutant Ninja Turtles Source Material",
+     "type": "masterpiece",
+     "count": 40
+    },
+    {
+     "code": "TMC",
+     "name": "Teenage Mutant Ninja Turtles Eternal",
+     "type": "eternal",
+     "count": 214
+    }
+   ]
+  },
+  {
+   "code": "ecl",
+   "name": "Lorwyn Eclipsed",
+   "released": "2026-01-23",
+   "icon": "https://svgs.scryfall.io/sets/ecl.svg?1794805200",
+   "type": "expansion",
+   "printings": 1133,
+   "coreNames": 273,
+   "sets": [
+    {
+     "code": "ECL",
+     "name": "Lorwyn Eclipsed",
+     "type": "expansion",
+     "count": 793
+    },
+    {
+     "code": "ECC",
+     "name": "Lorwyn Eclipsed Commander",
+     "type": "commander",
+     "count": 180
+    },
+    {
+     "code": "PECL",
+     "name": "Lorwyn Eclipsed Promos",
+     "type": "promo",
+     "count": 160
+    }
+   ]
+  },
+  {
+   "code": "tla",
+   "name": "Avatar: The Last Airbender",
+   "released": "2025-11-21",
+   "icon": "https://svgs.scryfall.io/sets/tla.svg?1794805200",
+   "type": "expansion",
+   "printings": 1425,
+   "coreNames": 286,
+   "sets": [
+    {
+     "code": "TLA",
+     "name": "Avatar: The Last Airbender",
+     "type": "expansion",
+     "count": 781
+    },
+    {
+     "code": "PTLA",
+     "name": "Avatar: The Last Airbender Promos",
+     "type": "promo",
+     "count": 80
+    },
+    {
+     "code": "TLE",
+     "name": "Avatar: The Last Airbender Eternal",
+     "type": "eternal",
+     "count": 564
+    }
+   ]
+  },
+  {
+   "code": "mar",
+   "name": "Marvel Universe",
+   "released": "2025-09-26",
+   "icon": "https://svgs.scryfall.io/sets/mar.svg?1794805200",
+   "type": "masterpiece",
+   "printings": 208,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "MAR",
+     "name": "Marvel Universe",
+     "type": "masterpiece",
+     "count": 200
+    },
+    {
+     "code": "LMAR",
+     "name": "Marvel Legends Series Inserts",
+     "type": "promo",
+     "count": 8
+    }
+   ]
+  },
+  {
+   "code": "spm",
+   "name": "Marvel's Spider-Man",
+   "released": "2025-09-26",
+   "icon": "https://svgs.scryfall.io/sets/spm.svg?1794805200",
+   "type": "expansion",
+   "printings": 677,
+   "coreNames": 193,
+   "sets": [
+    {
+     "code": "SPM",
+     "name": "Marvel's Spider-Man",
+     "type": "expansion",
+     "count": 557
+    },
+    {
+     "code": "PSPM",
+     "name": "Marvel's Spider-Man Promos",
+     "type": "promo",
+     "count": 68
+    },
+    {
+     "code": "SPE",
+     "name": "Marvel's Spider-Man Eternal",
+     "type": "eternal",
+     "count": 52
+    }
+   ]
+  },
+  {
+   "code": "ph23",
+   "name": "2023 Heroes of the Realm",
+   "released": "2025-08-24",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 2,
+   "coreNames": 2,
+   "sets": [
+    {
+     "code": "PH23",
+     "name": "2023 Heroes of the Realm",
+     "type": "funny",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "eoe",
+   "name": "Edge of Eternities",
+   "released": "2025-08-01",
+   "icon": "https://svgs.scryfall.io/sets/eoe.svg?1794805200",
+   "type": "expansion",
+   "printings": 1465,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "EOE",
+     "name": "Edge of Eternities",
+     "type": "expansion",
+     "count": 760
+    },
+    {
+     "code": "EOC",
+     "name": "Edge of Eternities Commander",
+     "type": "commander",
+     "count": 195
+    },
+    {
+     "code": "EOS",
+     "name": "Edge of Eternities: Stellar Sights",
+     "type": "masterpiece",
+     "count": 270
+    },
+    {
+     "code": "PEOE",
+     "name": "Edge of Eternities Promos",
+     "type": "promo",
+     "count": 240
+    }
+   ]
+  },
+  {
+   "code": "fin",
+   "name": "Final Fantasy",
+   "released": "2025-06-13",
+   "icon": "https://svgs.scryfall.io/sets/fin.svg?1794805200",
+   "type": "expansion",
+   "printings": 2278,
+   "coreNames": 299,
+   "sets": [
+    {
+     "code": "FIN",
+     "name": "Final Fantasy",
+     "type": "expansion",
+     "count": 1114
+    },
+    {
+     "code": "FCA",
+     "name": "Final Fantasy: Through the Ages",
+     "type": "masterpiece",
+     "count": 128
+    },
+    {
+     "code": "FIC",
+     "name": "Final Fantasy Commander",
+     "type": "commander",
+     "count": 937
+    },
+    {
+     "code": "PFIN",
+     "name": "Final Fantasy Promos",
+     "type": "promo",
+     "count": 94
+    },
+    {
+     "code": "PSS5",
+     "name": "FIN Standard Showdown",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "RFIN",
+     "name": "Final Fantasy Regional Promos",
+     "type": "promo",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "tdm",
+   "name": "Tarkir: Dragonstorm",
+   "released": "2025-04-11",
+   "icon": "https://svgs.scryfall.io/sets/tdm.svg?1794805200",
+   "type": "expansion",
+   "printings": 1492,
+   "coreNames": 276,
+   "sets": [
+    {
+     "code": "TDM",
+     "name": "Tarkir: Dragonstorm",
+     "type": "expansion",
+     "count": 829
+    },
+    {
+     "code": "PTDM",
+     "name": "Tarkir: Dragonstorm Promos",
+     "type": "promo",
+     "count": 240
+    },
+    {
+     "code": "TDC",
+     "name": "Tarkir: Dragonstorm Commander",
+     "type": "commander",
+     "count": 423
+    }
+   ]
+  },
+  {
+   "code": "dft",
+   "name": "Aetherdrift",
+   "released": "2025-02-14",
+   "icon": "https://svgs.scryfall.io/sets/dft.svg?1794805200",
+   "type": "expansion",
+   "printings": 1381,
+   "coreNames": 276,
+   "sets": [
+    {
+     "code": "DFT",
+     "name": "Aetherdrift",
+     "type": "expansion",
+     "count": 953
+    },
+    {
+     "code": "DRC",
+     "name": "Aetherdrift Commander",
+     "type": "commander",
+     "count": 188
+    },
+    {
+     "code": "PDFT",
+     "name": "Aetherdrift Promos",
+     "type": "promo",
+     "count": 240
+    }
+   ]
+  },
+  {
+   "code": "inr",
+   "name": "Innistrad Remastered",
+   "released": "2025-01-24",
+   "icon": "https://svgs.scryfall.io/sets/inr.svg?1794805200",
+   "type": "masters",
+   "printings": 988,
+   "coreNames": 287,
+   "sets": [
+    {
+     "code": "INR",
+     "name": "Innistrad Remastered",
+     "type": "masters",
+     "count": 988
+    }
+   ]
+  },
+  {
+   "code": "fdn",
+   "name": "Foundations",
+   "released": "2024-11-15",
+   "icon": "https://svgs.scryfall.io/sets/fdn.svg?1794805200",
+   "type": "core",
+   "printings": 2408,
+   "coreNames": 276,
+   "sets": [
+    {
+     "code": "FDN",
+     "name": "Foundations",
+     "type": "core",
+     "count": 1179
+    },
+    {
+     "code": "FDC",
+     "name": "Foundations Commander",
+     "type": "commander",
+     "count": 319
+    },
+    {
+     "code": "J25",
+     "name": "Foundations Jumpstart",
+     "type": "draft_innovation",
+     "count": 779
+    },
+    {
+     "code": "PFDN",
+     "name": "Foundations Promos",
+     "type": "promo",
+     "count": 131
+    }
+   ]
+  },
+  {
+   "code": "dsk",
+   "name": "Duskmourn: House of Horror",
+   "released": "2024-09-27",
+   "icon": "https://svgs.scryfall.io/sets/dsk.svg?1794805200",
+   "type": "expansion",
+   "printings": 1428,
+   "coreNames": 276,
+   "sets": [
+    {
+     "code": "DSK",
+     "name": "Duskmourn: House of Horror",
+     "type": "expansion",
+     "count": 807
+    },
+    {
+     "code": "DSC",
+     "name": "Duskmourn: House of Horror Commander",
+     "type": "commander",
+     "count": 381
+    },
+    {
+     "code": "PDSK",
+     "name": "Duskmourn: House of Horror Promos",
+     "type": "promo",
+     "count": 240
+    }
+   ]
+  },
+  {
+   "code": "blb",
+   "name": "Bloomburrow",
+   "released": "2024-08-02",
+   "icon": "https://svgs.scryfall.io/sets/blb.svg?1794805200",
+   "type": "expansion",
+   "printings": 1396,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "BLB",
+     "name": "Bloomburrow",
+     "type": "expansion",
+     "count": 767
+    },
+    {
+     "code": "BLC",
+     "name": "Bloomburrow Commander",
+     "type": "commander",
+     "count": 389
+    },
+    {
+     "code": "PBLB",
+     "name": "Bloomburrow Promos",
+     "type": "promo",
+     "count": 240
+    }
+   ]
+  },
+  {
+   "code": "mb2",
+   "name": "Mystery Booster 2",
+   "released": "2024-08-02",
+   "icon": "https://svgs.scryfall.io/sets/mb2.svg?1794805200",
+   "type": "masters",
+   "printings": 503,
+   "coreNames": 240,
+   "sets": [
+    {
+     "code": "MB2",
+     "name": "Mystery Booster 2",
+     "type": "masters",
+     "count": 503
+    }
+   ]
+  },
+  {
+   "code": "acr",
+   "name": "Assassin's Creed",
+   "released": "2024-07-05",
+   "icon": "https://svgs.scryfall.io/sets/acr.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 480,
+   "coreNames": 105,
+   "sets": [
+    {
+     "code": "ACR",
+     "name": "Assassin's Creed",
+     "type": "draft_innovation",
+     "count": 480
+    }
+   ]
+  },
+  {
+   "code": "mh3",
+   "name": "Modern Horizons 3",
+   "released": "2024-06-14",
+   "icon": "https://svgs.scryfall.io/sets/mh3.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 1860,
+   "coreNames": 303,
+   "sets": [
+    {
+     "code": "MH3",
+     "name": "Modern Horizons 3",
+     "type": "draft_innovation",
+     "count": 991
+    },
+    {
+     "code": "H2R",
+     "name": "Modern Horizons 2 Timeshifts",
+     "type": "draft_innovation",
+     "count": 32
+    },
+    {
+     "code": "M3C",
+     "name": "Modern Horizons 3 Commander",
+     "type": "commander",
+     "count": 733
+    },
+    {
+     "code": "PMH3",
+     "name": "Modern Horizons 3 Promos",
+     "type": "promo",
+     "count": 104
+    }
+   ]
+  },
+  {
+   "code": "otj",
+   "name": "Outlaws of Thunder Junction",
+   "released": "2024-04-19",
+   "icon": "https://svgs.scryfall.io/sets/otj.svg?1794805200",
+   "type": "expansion",
+   "printings": 1666,
+   "coreNames": 276,
+   "sets": [
+    {
+     "code": "OTJ",
+     "name": "Outlaws of Thunder Junction",
+     "type": "expansion",
+     "count": 746
+    },
+    {
+     "code": "BIG",
+     "name": "The Big Score",
+     "type": "expansion",
+     "count": 185
+    },
+    {
+     "code": "OTC",
+     "name": "Outlaws of Thunder Junction Commander",
+     "type": "commander",
+     "count": 350
+    },
+    {
+     "code": "OTP",
+     "name": "Breaking News",
+     "type": "masterpiece",
+     "count": 145
+    },
+    {
+     "code": "POTJ",
+     "name": "Outlaws of Thunder Junction Promos",
+     "type": "promo",
+     "count": 240
+    }
+   ]
+  },
+  {
+   "code": "pip",
+   "name": "Fallout",
+   "released": "2024-03-08",
+   "icon": "https://svgs.scryfall.io/sets/pip.svg?1794805200",
+   "type": "commander",
+   "printings": 1588,
+   "coreNames": 308,
+   "sets": [
+    {
+     "code": "PIP",
+     "name": "Fallout",
+     "type": "commander",
+     "count": 1588
+    }
+   ]
+  },
+  {
+   "code": "mkm",
+   "name": "Murders at Karlov Manor",
+   "released": "2024-02-09",
+   "icon": "https://svgs.scryfall.io/sets/mkm.svg?1794805200",
+   "type": "expansion",
+   "printings": 1779,
+   "coreNames": 276,
+   "sets": [
+    {
+     "code": "MKM",
+     "name": "Murders at Karlov Manor",
+     "type": "expansion",
+     "count": 854
+    },
+    {
+     "code": "CLU",
+     "name": "Ravnica: Clue Edition",
+     "type": "draft_innovation",
+     "count": 284
+    },
+    {
+     "code": "MKC",
+     "name": "Murders at Karlov Manor Commander",
+     "type": "commander",
+     "count": 366
+    },
+    {
+     "code": "PMKM",
+     "name": "Murders at Karlov Manor Promos",
+     "type": "promo",
+     "count": 270
+    },
+    {
+     "code": "PSS4",
+     "name": "MKM Standard Showdown",
+     "type": "promo",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "rvr",
+   "name": "Ravnica Remastered",
+   "released": "2024-01-12",
+   "icon": "https://svgs.scryfall.io/sets/rvr.svg?1794805200",
+   "type": "masters",
+   "printings": 997,
+   "coreNames": 291,
+   "sets": [
+    {
+     "code": "RVR",
+     "name": "Ravnica Remastered",
+     "type": "masters",
+     "count": 997
+    }
+   ]
+  },
+  {
+   "code": "lci",
+   "name": "The Lost Caverns of Ixalan",
+   "released": "2023-11-17",
+   "icon": "https://svgs.scryfall.io/sets/lci.svg?1794805200",
+   "type": "expansion",
+   "printings": 1523,
+   "coreNames": 291,
+   "sets": [
+    {
+     "code": "LCI",
+     "name": "The Lost Caverns of Ixalan",
+     "type": "expansion",
+     "count": 822
+    },
+    {
+     "code": "LCC",
+     "name": "The Lost Caverns of Ixalan Commander",
+     "type": "commander",
+     "count": 426
+    },
+    {
+     "code": "PLCI",
+     "name": "The Lost Caverns of Ixalan Promos",
+     "type": "promo",
+     "count": 204
+    },
+    {
+     "code": "REX",
+     "name": "Jurassic World Collection",
+     "type": "eternal",
+     "count": 71
+    }
+   ]
+  },
+  {
+   "code": "spg",
+   "name": "Special Guests",
+   "released": "2023-11-17",
+   "icon": "https://svgs.scryfall.io/sets/spg.svg?1794805200",
+   "type": "masterpiece",
+   "printings": 323,
+   "coreNames": 10,
+   "sets": [
+    {
+     "code": "SPG",
+     "name": "Special Guests",
+     "type": "masterpiece",
+     "count": 323
+    }
+   ]
+  },
+  {
+   "code": "who",
+   "name": "Doctor Who",
+   "released": "2023-10-13",
+   "icon": "https://svgs.scryfall.io/sets/who.svg?1794805200",
+   "type": "commander",
+   "printings": 1730,
+   "coreNames": 309,
+   "sets": [
+    {
+     "code": "WHO",
+     "name": "Doctor Who",
+     "type": "commander",
+     "count": 1730
+    }
+   ]
+  },
+  {
+   "code": "woe",
+   "name": "Wilds of Eldraine",
+   "released": "2023-09-08",
+   "icon": "https://svgs.scryfall.io/sets/woe.svg?1794805200",
+   "type": "expansion",
+   "printings": 1378,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "WOE",
+     "name": "Wilds of Eldraine",
+     "type": "expansion",
+     "count": 755
+    },
+    {
+     "code": "PWOE",
+     "name": "Wilds of Eldraine Promos",
+     "type": "promo",
+     "count": 240
+    },
+    {
+     "code": "WOC",
+     "name": "Wilds of Eldraine Commander",
+     "type": "commander",
+     "count": 197
+    },
+    {
+     "code": "WOT",
+     "name": "Wilds of Eldraine: Enchanting Tales",
+     "type": "masterpiece",
+     "count": 186
+    }
+   ]
+  },
+  {
+   "code": "cmm",
+   "name": "Commander Masters",
+   "released": "2023-08-04",
+   "icon": "https://svgs.scryfall.io/sets/cmm.svg?1794805200",
+   "type": "masters",
+   "printings": 1634,
+   "coreNames": 441,
+   "sets": [
+    {
+     "code": "CMM",
+     "name": "Commander Masters",
+     "type": "masters",
+     "count": 1634
+    }
+   ]
+  },
+  {
+   "code": "ph22",
+   "name": "2022 Heroes of the Realm",
+   "released": "2023-08-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 5,
+   "coreNames": 5,
+   "sets": [
+    {
+     "code": "PH22",
+     "name": "2022 Heroes of the Realm",
+     "type": "funny",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "ltr",
+   "name": "The Lord of the Rings: Tales of Middle-earth",
+   "released": "2023-06-23",
+   "icon": "https://svgs.scryfall.io/sets/ltr.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 2396,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "LTR",
+     "name": "The Lord of the Rings: Tales of Middle-earth",
+     "type": "draft_innovation",
+     "count": 1545
+    },
+    {
+     "code": "LTC",
+     "name": "Tales of Middle-earth Commander",
+     "type": "commander",
+     "count": 761
+    },
+    {
+     "code": "PLTC",
+     "name": "Tales of Middle-earth Deluxe Commander Kit",
+     "type": "promo",
+     "count": 4
+    },
+    {
+     "code": "PLTR",
+     "name": "Tales of Middle-earth Promos",
+     "type": "promo",
+     "count": 86
+    }
+   ]
+  },
+  {
+   "code": "mat",
+   "name": "March of the Machine: The Aftermath",
+   "released": "2023-05-12",
+   "icon": "https://svgs.scryfall.io/sets/mat.svg?1794805200",
+   "type": "expansion",
+   "printings": 381,
+   "coreNames": 50,
+   "sets": [
+    {
+     "code": "MAT",
+     "name": "March of the Machine: The Aftermath",
+     "type": "expansion",
+     "count": 365
+    },
+    {
+     "code": "PMAT",
+     "name": "March of the Machine: The Aftermath Promos",
+     "type": "promo",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "mom",
+   "name": "March of the Machine",
+   "released": "2023-04-21",
+   "icon": "https://svgs.scryfall.io/sets/mom.svg?1794805200",
+   "type": "expansion",
+   "printings": 1767,
+   "coreNames": 281,
+   "sets": [
+    {
+     "code": "MOM",
+     "name": "March of the Machine",
+     "type": "expansion",
+     "count": 762
+    },
+    {
+     "code": "MOC",
+     "name": "March of the Machine Commander",
+     "type": "commander",
+     "count": 492
+    },
+    {
+     "code": "MUL",
+     "name": "Multiverse Legends",
+     "type": "masterpiece",
+     "count": 325
+    },
+    {
+     "code": "PMOM",
+     "name": "March of the Machine Promos",
+     "type": "promo",
+     "count": 188
+    }
+   ]
+  },
+  {
+   "code": "unk",
+   "name": "Unknown Event",
+   "released": "2023-02-15",
+   "icon": "https://svgs.scryfall.io/sets/planeswalker.svg?1794805200",
+   "type": "funny",
+   "printings": 693,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "UNK",
+     "name": "Unknown Event",
+     "type": "funny",
+     "count": 557
+    },
+    {
+     "code": "OUNK",
+     "name": "Black Lotus Unknown Planechase",
+     "type": "funny",
+     "count": 116
+    },
+    {
+     "code": "PUNK",
+     "name": "Prismatic Pride",
+     "type": "funny",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "code": "one",
+   "name": "Phyrexia: All Will Be One",
+   "released": "2023-02-10",
+   "icon": "https://svgs.scryfall.io/sets/one.svg?1794805200",
+   "type": "expansion",
+   "printings": 1300,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "ONE",
+     "name": "Phyrexia: All Will Be One",
+     "type": "expansion",
+     "count": 862
+    },
+    {
+     "code": "ONC",
+     "name": "Phyrexia: All Will Be One Commander",
+     "type": "commander",
+     "count": 198
+    },
+    {
+     "code": "PONE",
+     "name": "Phyrexia: All Will Be One Promos",
+     "type": "promo",
+     "count": 240
+    }
+   ]
+  },
+  {
+   "code": "dmr",
+   "name": "Dominaria Remastered",
+   "released": "2023-01-13",
+   "icon": "https://svgs.scryfall.io/sets/dmr.svg?1794805200",
+   "type": "masters",
+   "printings": 913,
+   "coreNames": 261,
+   "sets": [
+    {
+     "code": "DMR",
+     "name": "Dominaria Remastered",
+     "type": "masters",
+     "count": 913
+    }
+   ]
+  },
+  {
+   "code": "j22",
+   "name": "Jumpstart 2022",
+   "released": "2022-12-02",
+   "icon": "https://svgs.scryfall.io/sets/j22.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 835,
+   "coreNames": 51,
+   "sets": [
+    {
+     "code": "J22",
+     "name": "Jumpstart 2022",
+     "type": "draft_innovation",
+     "count": 835
+    }
+   ]
+  },
+  {
+   "code": "scd",
+   "name": "Starter Commander Decks",
+   "released": "2022-12-02",
+   "icon": "https://svgs.scryfall.io/sets/scd.svg?1794805200",
+   "type": "commander",
+   "printings": 352,
+   "coreNames": 332,
+   "sets": [
+    {
+     "code": "SCD",
+     "name": "Starter Commander Decks",
+     "type": "commander",
+     "count": 352
+    }
+   ]
+  },
+  {
+   "code": "bro",
+   "name": "The Brothers' War",
+   "released": "2022-11-18",
+   "icon": "https://svgs.scryfall.io/sets/bro.svg?1794805200",
+   "type": "expansion",
+   "printings": 1623,
+   "coreNames": 272,
+   "sets": [
+    {
+     "code": "BRO",
+     "name": "The Brothers' War",
+     "type": "expansion",
+     "count": 767
+    },
+    {
+     "code": "BOT",
+     "name": "Transformers",
+     "type": "eternal",
+     "count": 58
+    },
+    {
+     "code": "BRC",
+     "name": "The Brothers' War Commander",
+     "type": "commander",
+     "count": 232
+    },
+    {
+     "code": "BRR",
+     "name": "The Brothers' War Retro Artifacts",
+     "type": "masterpiece",
+     "count": 315
+    },
+    {
+     "code": "PBRO",
+     "name": "The Brothers' War Promos",
+     "type": "promo",
+     "count": 251
+    }
+   ]
+  },
+  {
+   "code": "gn3",
+   "name": "Game Night: Free-for-All",
+   "released": "2022-10-14",
+   "icon": "https://svgs.scryfall.io/sets/gn3.svg?1794805200",
+   "type": "box",
+   "printings": 135,
+   "coreNames": 120,
+   "sets": [
+    {
+     "code": "GN3",
+     "name": "Game Night: Free-for-All",
+     "type": "box",
+     "count": 135
+    }
+   ]
+  },
+  {
+   "code": "40k",
+   "name": "Warhammer 40,000 Commander",
+   "released": "2022-10-07",
+   "icon": "https://svgs.scryfall.io/sets/40k.svg?1794805200",
+   "type": "commander",
+   "printings": 617,
+   "coreNames": 160,
+   "sets": [
+    {
+     "code": "40K",
+     "name": "Warhammer 40,000 Commander",
+     "type": "commander",
+     "count": 617
+    }
+   ]
+  },
+  {
+   "code": "unf",
+   "name": "Unfinity",
+   "released": "2022-10-07",
+   "icon": "https://svgs.scryfall.io/sets/unf.svg?1794805200",
+   "type": "funny",
+   "printings": 1074,
+   "coreNames": 205,
+   "sets": [
+    {
+     "code": "UNF",
+     "name": "Unfinity",
+     "type": "funny",
+     "count": 1026
+    },
+    {
+     "code": "SUNF",
+     "name": "Unfinity Sticker Sheets",
+     "type": "funny",
+     "count": 48
+    }
+   ]
+  },
+  {
+   "code": "dmu",
+   "name": "Dominaria United",
+   "released": "2022-09-09",
+   "icon": "https://svgs.scryfall.io/sets/dmu.svg?1794805200",
+   "type": "expansion",
+   "printings": 1346,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "DMU",
+     "name": "Dominaria United",
+     "type": "expansion",
+     "count": 823
+    },
+    {
+     "code": "DMC",
+     "name": "Dominaria United Commander",
+     "type": "commander",
+     "count": 282
+    },
+    {
+     "code": "PDMU",
+     "name": "Dominaria United Promos",
+     "type": "promo",
+     "count": 241
+    }
+   ]
+  },
+  {
+   "code": "ph21",
+   "name": "2021 Heroes of the Realm",
+   "released": "2022-08-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 4,
+   "coreNames": 4,
+   "sets": [
+    {
+     "code": "PH21",
+     "name": "2021 Heroes of the Realm",
+     "type": "funny",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "2x2",
+   "name": "Double Masters 2022",
+   "released": "2022-07-08",
+   "icon": "https://svgs.scryfall.io/sets/2x2.svg?1794805200",
+   "type": "masters",
+   "printings": 990,
+   "coreNames": 331,
+   "sets": [
+    {
+     "code": "2X2",
+     "name": "Double Masters 2022",
+     "type": "masters",
+     "count": 990
+    }
+   ]
+  },
+  {
+   "code": "clb",
+   "name": "Commander Legends: Battle for Baldur's Gate",
+   "released": "2022-06-10",
+   "icon": "https://svgs.scryfall.io/sets/clb.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 1580,
+   "coreNames": 361,
+   "sets": [
+    {
+     "code": "CLB",
+     "name": "Commander Legends: Battle for Baldur's Gate",
+     "type": "draft_innovation",
+     "count": 1471
+    },
+    {
+     "code": "PCLB",
+     "name": "Battle for Baldur's Gate Promos",
+     "type": "promo",
+     "count": 109
+    }
+   ]
+  },
+  {
+   "code": "snc",
+   "name": "Streets of New Capenna",
+   "released": "2022-04-29",
+   "icon": "https://svgs.scryfall.io/sets/snc.svg?1794805200",
+   "type": "expansion",
+   "printings": 1594,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "SNC",
+     "name": "Streets of New Capenna",
+     "type": "expansion",
+     "count": 870
+    },
+    {
+     "code": "NCC",
+     "name": "New Capenna Commander",
+     "type": "commander",
+     "count": 483
+    },
+    {
+     "code": "PSNC",
+     "name": "Streets of New Capenna Promos",
+     "type": "promo",
+     "count": 241
+    }
+   ]
+  },
+  {
+   "code": "q07",
+   "name": "Challenger Decks 2022",
+   "released": "2022-04-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "box",
+   "printings": 1,
+   "coreNames": 1,
+   "sets": [
+    {
+     "code": "Q07",
+     "name": "Challenger Decks 2022",
+     "type": "box",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "neo",
+   "name": "Kamigawa: Neon Dynasty",
+   "released": "2022-02-18",
+   "icon": "https://svgs.scryfall.io/sets/neo.svg?1794805200",
+   "type": "expansion",
+   "printings": 1417,
+   "coreNames": 287,
+   "sets": [
+    {
+     "code": "NEO",
+     "name": "Kamigawa: Neon Dynasty",
+     "type": "expansion",
+     "count": 1009
+    },
+    {
+     "code": "NEC",
+     "name": "Neon Dynasty Commander",
+     "type": "commander",
+     "count": 191
+    },
+    {
+     "code": "PNEO",
+     "name": "Kamigawa: Neon Dynasty Promos",
+     "type": "promo",
+     "count": 217
+    }
+   ]
+  },
+  {
+   "code": "dbl",
+   "name": "Innistrad: Double Feature",
+   "released": "2022-01-28",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 1069,
+   "coreNames": 531,
+   "sets": [
+    {
+     "code": "DBL",
+     "name": "Innistrad: Double Feature",
+     "type": "draft_innovation",
+     "count": 1069
+    }
+   ]
+  },
+  {
+   "code": "cc2",
+   "name": "Commander Collection: Black",
+   "released": "2022-01-28",
+   "icon": "https://svgs.scryfall.io/sets/cc2.svg?1794805200",
+   "type": "arsenal",
+   "printings": 18,
+   "coreNames": 8,
+   "sets": [
+    {
+     "code": "CC2",
+     "name": "Commander Collection: Black",
+     "type": "arsenal",
+     "count": 18
+    }
+   ]
+  },
+  {
+   "code": "vow",
+   "name": "Innistrad: Crimson Vow",
+   "released": "2021-11-19",
+   "icon": "https://svgs.scryfall.io/sets/vow.svg?1794805200",
+   "type": "expansion",
+   "printings": 1162,
+   "coreNames": 272,
+   "sets": [
+    {
+     "code": "VOW",
+     "name": "Innistrad: Crimson Vow",
+     "type": "expansion",
+     "count": 814
+    },
+    {
+     "code": "PVOW",
+     "name": "Innistrad: Crimson Vow Promos",
+     "type": "promo",
+     "count": 156
+    },
+    {
+     "code": "VOC",
+     "name": "Crimson Vow Commander",
+     "type": "commander",
+     "count": 192
+    }
+   ]
+  },
+  {
+   "code": "q06",
+   "name": "Pioneer Challenger Decks 2021",
+   "released": "2021-10-15",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "box",
+   "printings": 10,
+   "coreNames": 10,
+   "sets": [
+    {
+     "code": "Q06",
+     "name": "Pioneer Challenger Decks 2021",
+     "type": "box",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "mid",
+   "name": "Innistrad: Midnight Hunt",
+   "released": "2021-09-24",
+   "icon": "https://svgs.scryfall.io/sets/mid.svg?1794805200",
+   "type": "expansion",
+   "printings": 1194,
+   "coreNames": 272,
+   "sets": [
+    {
+     "code": "MID",
+     "name": "Innistrad: Midnight Hunt",
+     "type": "expansion",
+     "count": 780
+    },
+    {
+     "code": "MIC",
+     "name": "Midnight Hunt Commander",
+     "type": "commander",
+     "count": 191
+    },
+    {
+     "code": "PMID",
+     "name": "Innistrad: Midnight Hunt Promos",
+     "type": "promo",
+     "count": 223
+    }
+   ]
+  },
+  {
+   "code": "cmb2",
+   "name": "Mystery Booster Playtest Cards 2021",
+   "released": "2021-08-20",
+   "icon": "https://svgs.scryfall.io/sets/planeswalker.svg?1794805200",
+   "type": "funny",
+   "printings": 121,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "CMB2",
+     "name": "Mystery Booster Playtest Cards 2021",
+     "type": "funny",
+     "count": 121
+    }
+   ]
+  },
+  {
+   "code": "ph20",
+   "name": "2020 Heroes of the Realm",
+   "released": "2021-08-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 3,
+   "coreNames": 3,
+   "sets": [
+    {
+     "code": "PH20",
+     "name": "2020 Heroes of the Realm",
+     "type": "funny",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "afr",
+   "name": "Adventures in the Forgotten Realms",
+   "released": "2021-07-23",
+   "icon": "https://svgs.scryfall.io/sets/afr.svg?1794805200",
+   "type": "expansion",
+   "printings": 1455,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "AFR",
+     "name": "Adventures in the Forgotten Realms",
+     "type": "expansion",
+     "count": 802
+    },
+    {
+     "code": "AFC",
+     "name": "Forgotten Realms Commander",
+     "type": "commander",
+     "count": 331
+    },
+    {
+     "code": "PAFR",
+     "name": "Adventures in the Forgotten Realms Promos",
+     "type": "promo",
+     "count": 322
+    }
+   ]
+  },
+  {
+   "code": "mh2",
+   "name": "Modern Horizons 2",
+   "released": "2021-06-18",
+   "icon": "https://svgs.scryfall.io/sets/mh2.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 1267,
+   "coreNames": 303,
+   "sets": [
+    {
+     "code": "MH2",
+     "name": "Modern Horizons 2",
+     "type": "draft_innovation",
+     "count": 1095
+    },
+    {
+     "code": "H1R",
+     "name": "Modern Horizons 1 Timeshifts",
+     "type": "draft_innovation",
+     "count": 80
+    },
+    {
+     "code": "PMH2",
+     "name": "Modern Horizons 2 Promos",
+     "type": "promo",
+     "count": 92
+    }
+   ]
+  },
+  {
+   "code": "c21",
+   "name": "Commander 2021",
+   "released": "2021-04-23",
+   "icon": "https://svgs.scryfall.io/sets/c21.svg?1794805200",
+   "type": "commander",
+   "printings": 409,
+   "coreNames": 71,
+   "sets": [
+    {
+     "code": "C21",
+     "name": "Commander 2021",
+     "type": "commander",
+     "count": 409
+    }
+   ]
+  },
+  {
+   "code": "stx",
+   "name": "Strixhaven: School of Mages",
+   "released": "2021-04-23",
+   "icon": "https://svgs.scryfall.io/sets/stx.svg?1794805200",
+   "type": "expansion",
+   "printings": 1379,
+   "coreNames": 275,
+   "sets": [
+    {
+     "code": "STX",
+     "name": "Strixhaven: School of Mages",
+     "type": "expansion",
+     "count": 763
+    },
+    {
+     "code": "PSTX",
+     "name": "Strixhaven: School of Mages Promos",
+     "type": "promo",
+     "count": 238
+    },
+    {
+     "code": "STA",
+     "name": "Strixhaven Mystical Archive",
+     "type": "masterpiece",
+     "count": 378
+    }
+   ]
+  },
+  {
+   "code": "tsr",
+   "name": "Time Spiral Remastered",
+   "released": "2021-03-19",
+   "icon": "https://svgs.scryfall.io/sets/tsr.svg?1794805200",
+   "type": "masters",
+   "printings": 827,
+   "coreNames": 289,
+   "sets": [
+    {
+     "code": "TSR",
+     "name": "Time Spiral Remastered",
+     "type": "masters",
+     "count": 821
+    },
+    {
+     "code": "PTSR",
+     "name": "Time Spiral Remastered Promos",
+     "type": "promo",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "code": "khm",
+   "name": "Kaldheim",
+   "released": "2021-02-05",
+   "icon": "https://svgs.scryfall.io/sets/khm.svg?1794805200",
+   "type": "expansion",
+   "printings": 1138,
+   "coreNames": 280,
+   "sets": [
+    {
+     "code": "KHM",
+     "name": "Kaldheim",
+     "type": "expansion",
+     "count": 791
+    },
+    {
+     "code": "KHC",
+     "name": "Kaldheim Commander",
+     "type": "commander",
+     "count": 121
+    },
+    {
+     "code": "PKHM",
+     "name": "Kaldheim Promos",
+     "type": "promo",
+     "count": 226
+    }
+   ]
+  },
+  {
+   "code": "cc1",
+   "name": "Commander Collection: Green",
+   "released": "2020-12-04",
+   "icon": "https://svgs.scryfall.io/sets/cc1.svg?1794805200",
+   "type": "arsenal",
+   "printings": 16,
+   "coreNames": 8,
+   "sets": [
+    {
+     "code": "CC1",
+     "name": "Commander Collection: Green",
+     "type": "arsenal",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "cmr",
+   "name": "Commander Legends",
+   "released": "2020-11-20",
+   "icon": "https://svgs.scryfall.io/sets/cmr.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 1195,
+   "coreNames": 361,
+   "sets": [
+    {
+     "code": "CMR",
+     "name": "Commander Legends",
+     "type": "draft_innovation",
+     "count": 1183
+    },
+    {
+     "code": "PCMR",
+     "name": "Commander Legends Promos",
+     "type": "promo",
+     "count": 12
+    }
+   ]
+  },
+  {
+   "code": "plst",
+   "name": "The List",
+   "released": "2020-09-26",
+   "icon": "https://svgs.scryfall.io/sets/planeswalker.svg?1794805200",
+   "type": "masters",
+   "printings": 5834,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PLST",
+     "name": "The List",
+     "type": "masters",
+     "count": 5772
+    },
+    {
+     "code": "ULST",
+     "name": "The List (Unfinity Foil Edition)",
+     "type": "funny",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "code": "znr",
+   "name": "Zendikar Rising",
+   "released": "2020-09-25",
+   "icon": "https://svgs.scryfall.io/sets/znr.svg?1794805200",
+   "type": "expansion",
+   "printings": 1205,
+   "coreNames": 270,
+   "sets": [
+    {
+     "code": "ZNR",
+     "name": "Zendikar Rising",
+     "type": "expansion",
+     "count": 780
+    },
+    {
+     "code": "PZNR",
+     "name": "Zendikar Rising Promos",
+     "type": "promo",
+     "count": 221
+    },
+    {
+     "code": "ZNC",
+     "name": "Zendikar Rising Commander",
+     "type": "commander",
+     "count": 144
+    },
+    {
+     "code": "ZNE",
+     "name": "Zendikar Rising Expeditions",
+     "type": "masterpiece",
+     "count": 60
+    }
+   ]
+  },
+  {
+   "code": "2xm",
+   "name": "Double Masters",
+   "released": "2020-08-07",
+   "icon": "https://svgs.scryfall.io/sets/2xm.svg?1794805200",
+   "type": "masters",
+   "printings": 766,
+   "coreNames": 332,
+   "sets": [
+    {
+     "code": "2XM",
+     "name": "Double Masters",
+     "type": "masters",
+     "count": 766
+    }
+   ]
+  },
+  {
+   "code": "ph19",
+   "name": "2019 Heroes of the Realm",
+   "released": "2020-08-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 7,
+   "coreNames": 7,
+   "sets": [
+    {
+     "code": "PH19",
+     "name": "2019 Heroes of the Realm",
+     "type": "funny",
+     "count": 7
+    }
+   ]
+  },
+  {
+   "code": "jmp",
+   "name": "Jumpstart",
+   "released": "2020-07-17",
+   "icon": "https://svgs.scryfall.io/sets/jmp.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 496,
+   "coreNames": 43,
+   "sets": [
+    {
+     "code": "JMP",
+     "name": "Jumpstart",
+     "type": "draft_innovation",
+     "count": 496
+    }
+   ]
+  },
+  {
+   "code": "m21",
+   "name": "Core Set 2021",
+   "released": "2020-07-03",
+   "icon": "https://svgs.scryfall.io/sets/m21.svg?1794805200",
+   "type": "core",
+   "printings": 978,
+   "coreNames": 264,
+   "sets": [
+    {
+     "code": "M21",
+     "name": "Core Set 2021",
+     "type": "core",
+     "count": 773
+    },
+    {
+     "code": "PM21",
+     "name": "Core Set 2021 Promos",
+     "type": "promo",
+     "count": 205
+    }
+   ]
+  },
+  {
+   "code": "ss3",
+   "name": "Signature Spellbook: Chandra",
+   "released": "2020-06-26",
+   "icon": "https://svgs.scryfall.io/sets/ss3.svg?1794805200",
+   "type": "spellbook",
+   "printings": 16,
+   "coreNames": 8,
+   "sets": [
+    {
+     "code": "SS3",
+     "name": "Signature Spellbook: Chandra",
+     "type": "spellbook",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "iko",
+   "name": "Ikoria: Lair of Behemoths",
+   "released": "2020-04-24",
+   "icon": "https://svgs.scryfall.io/sets/iko.svg?1794805200",
+   "type": "expansion",
+   "printings": 978,
+   "coreNames": 264,
+   "sets": [
+    {
+     "code": "IKO",
+     "name": "Ikoria: Lair of Behemoths",
+     "type": "expansion",
+     "count": 773
+    },
+    {
+     "code": "PIKO",
+     "name": "Ikoria: Lair of Behemoths Promos",
+     "type": "promo",
+     "count": 205
+    }
+   ]
+  },
+  {
+   "code": "c20",
+   "name": "Commander 2020",
+   "released": "2020-04-17",
+   "icon": "https://svgs.scryfall.io/sets/c20.svg?1794805200",
+   "type": "commander",
+   "printings": 342,
+   "coreNames": 322,
+   "sets": [
+    {
+     "code": "C20",
+     "name": "Commander 2020",
+     "type": "commander",
+     "count": 342
+    }
+   ]
+  },
+  {
+   "code": "und",
+   "name": "Unsanctioned",
+   "released": "2020-02-29",
+   "icon": "https://svgs.scryfall.io/sets/und.svg?1794805200",
+   "type": "funny",
+   "printings": 101,
+   "coreNames": 89,
+   "sets": [
+    {
+     "code": "UND",
+     "name": "Unsanctioned",
+     "type": "funny",
+     "count": 101
+    }
+   ]
+  },
+  {
+   "code": "thb",
+   "name": "Theros Beyond Death",
+   "released": "2020-01-24",
+   "icon": "https://svgs.scryfall.io/sets/thb.svg?1794805200",
+   "type": "expansion",
+   "printings": 904,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "THB",
+     "name": "Theros Beyond Death",
+     "type": "expansion",
+     "count": 699
+    },
+    {
+     "code": "PTHB",
+     "name": "Theros Beyond Death Promos",
+     "type": "promo",
+     "count": 205
+    }
+   ]
+  },
+  {
+   "code": "sld",
+   "name": "Secret Lair Drop",
+   "released": "2019-12-02",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "box",
+   "printings": 5081,
+   "coreNames": 332,
+   "sets": [
+    {
+     "code": "SLD",
+     "name": "Secret Lair Drop",
+     "type": "box",
+     "count": 4698
+    },
+    {
+     "code": "SLC",
+     "name": "Secret Lair Countdown",
+     "type": "box",
+     "count": 231
+    },
+    {
+     "code": "SLP",
+     "name": "Secret Lair Promo",
+     "type": "promo",
+     "count": 106
+    },
+    {
+     "code": "SLU",
+     "name": "Secret Lair: Ultimate Edition",
+     "type": "box",
+     "count": 16
+    },
+    {
+     "code": "SLX",
+     "name": "Universes Within",
+     "type": "masters",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "code": "gn2",
+   "name": "Game Night 2019",
+   "released": "2019-11-15",
+   "icon": "https://svgs.scryfall.io/sets/gn2.svg?1794805200",
+   "type": "box",
+   "printings": 64,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "GN2",
+     "name": "Game Night 2019",
+     "type": "box",
+     "count": 64
+    }
+   ]
+  },
+  {
+   "code": "cmb1",
+   "name": "Mystery Booster Playtest Cards 2019",
+   "released": "2019-11-07",
+   "icon": "https://svgs.scryfall.io/sets/planeswalker.svg?1794805200",
+   "type": "funny",
+   "printings": 121,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "CMB1",
+     "name": "Mystery Booster Playtest Cards 2019",
+     "type": "funny",
+     "count": 121
+    }
+   ]
+  },
+  {
+   "code": "ptg",
+   "name": "Ponies: The Galloping",
+   "released": "2019-10-22",
+   "icon": "https://svgs.scryfall.io/sets/ptg.svg?1794805200",
+   "type": "funny",
+   "printings": 3,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PTG",
+     "name": "Ponies: The Galloping",
+     "type": "funny",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "eld",
+   "name": "Throne of Eldraine",
+   "released": "2019-10-04",
+   "icon": "https://svgs.scryfall.io/sets/eld.svg?1794805200",
+   "type": "expansion",
+   "printings": 975,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "ELD",
+     "name": "Throne of Eldraine",
+     "type": "expansion",
+     "count": 769
+    },
+    {
+     "code": "PELD",
+     "name": "Throne of Eldraine Promos",
+     "type": "promo",
+     "count": 206
+    }
+   ]
+  },
+  {
+   "code": "promo10",
+   "name": "Promos 2010s",
+   "released": "2019-10-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "promo",
+   "printings": 364,
+   "coreNames": 18,
+   "sets": [
+    {
+     "code": "PWCS",
+     "name": "Planeswalker Championship Promos",
+     "type": "promo",
+     "count": 46
+    },
+    {
+     "code": "PS19",
+     "name": "San Diego Comic-Con 2019",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "J19",
+     "name": "Judge Gift Cards 2019",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "PF19",
+     "name": "MagicFest 2019",
+     "type": "promo",
+     "count": 9
+    },
+    {
+     "code": "PS18",
+     "name": "San Diego Comic-Con 2018",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "PLNY",
+     "name": "Lunar New Year 2018",
+     "type": "promo",
+     "count": 1
+    },
+    {
+     "code": "PNAT",
+     "name": "Nationals Promos",
+     "type": "promo",
+     "count": 1
+    },
+    {
+     "code": "J18",
+     "name": "Judge Gift Cards 2018",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "F18",
+     "name": "Friday Night Magic 2018",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "PS17",
+     "name": "San Diego Comic-Con 2017",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "F17",
+     "name": "Friday Night Magic 2017",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "J17",
+     "name": "Judge Gift Cards 2017",
+     "type": "promo",
+     "count": 9
+    },
+    {
+     "code": "PS16",
+     "name": "San Diego Comic-Con 2016",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "F16",
+     "name": "Friday Night Magic 2016",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "J16",
+     "name": "Judge Gift Cards 2016",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "PS15",
+     "name": "San Diego Comic-Con 2015",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "J15",
+     "name": "Judge Gift Cards 2015",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "F15",
+     "name": "Friday Night Magic 2015",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "PDP15",
+     "name": "Duels of the Planeswalkers 2015 Promos",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "PS14",
+     "name": "San Diego Comic-Con 2014",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "F14",
+     "name": "Friday Night Magic 2014",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "J14",
+     "name": "Judge Gift Cards 2014",
+     "type": "promo",
+     "count": 14
+    },
+    {
+     "code": "PSDC",
+     "name": "San Diego Comic-Con 2013",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "WMC",
+     "name": "World Magic Cup Qualifiers",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "J13",
+     "name": "Judge Gift Cards 2013",
+     "type": "promo",
+     "count": 9
+    },
+    {
+     "code": "F13",
+     "name": "Friday Night Magic 2013",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "PDP14",
+     "name": "Duels of the Planeswalkers 2014 Promos",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "J12",
+     "name": "Judge Gift Cards 2012",
+     "type": "promo",
+     "count": 9
+    },
+    {
+     "code": "F12",
+     "name": "Friday Night Magic 2012",
+     "type": "promo",
+     "count": 13
+    },
+    {
+     "code": "PIDW",
+     "name": "IDW Comics Inserts",
+     "type": "promo",
+     "count": 17
+    },
+    {
+     "code": "PDP13",
+     "name": "Duels of the Planeswalkers 2013 Promos",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "PW12",
+     "name": "Wizards Play Network 2012",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "P11",
+     "name": "Magic Player Rewards 2011",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "F11",
+     "name": "Friday Night Magic 2011",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "G11",
+     "name": "Judge Gift Cards 2011",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "PDP12",
+     "name": "Duels of the Planeswalkers 2012 Promos",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "PW11",
+     "name": "Wizards Play Network 2011",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "PMPS11",
+     "name": "Magic Premiere Shop 2011",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "F10",
+     "name": "Friday Night Magic 2010",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "G10",
+     "name": "Judge Gift Cards 2010",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "P10",
+     "name": "Magic Player Rewards 2010",
+     "type": "promo",
+     "count": 13
+    },
+    {
+     "code": "PMPS10",
+     "name": "Magic Premiere Shop 2010",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PDP10",
+     "name": "Duels of the Planeswalkers 2010 Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "c19",
+   "name": "Commander 2019",
+   "released": "2019-08-23",
+   "icon": "https://svgs.scryfall.io/sets/c19.svg?1794805200",
+   "type": "commander",
+   "printings": 302,
+   "coreNames": 280,
+   "sets": [
+    {
+     "code": "C19",
+     "name": "Commander 2019",
+     "type": "commander",
+     "count": 302
+    }
+   ]
+  },
+  {
+   "code": "ph18",
+   "name": "2018 Heroes of the Realm",
+   "released": "2019-08-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 4,
+   "coreNames": 4,
+   "sets": [
+    {
+     "code": "PH18",
+     "name": "2018 Heroes of the Realm",
+     "type": "funny",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "m20",
+   "name": "Core Set 2020",
+   "released": "2019-07-12",
+   "icon": "https://svgs.scryfall.io/sets/m20.svg?1794805200",
+   "type": "core",
+   "printings": 851,
+   "coreNames": 265,
+   "sets": [
+    {
+     "code": "M20",
+     "name": "Core Set 2020",
+     "type": "core",
+     "count": 624
+    },
+    {
+     "code": "PM20",
+     "name": "Core Set 2020 Promos",
+     "type": "promo",
+     "count": 217
+    },
+    {
+     "code": "PPP1",
+     "name": "M20 Promo Packs",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "ss2",
+   "name": "Signature Spellbook: Gideon",
+   "released": "2019-06-28",
+   "icon": "https://svgs.scryfall.io/sets/ss2.svg?1794805200",
+   "type": "spellbook",
+   "printings": 16,
+   "coreNames": 8,
+   "sets": [
+    {
+     "code": "SS2",
+     "name": "Signature Spellbook: Gideon",
+     "type": "spellbook",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "mh1",
+   "name": "Modern Horizons",
+   "released": "2019-06-14",
+   "icon": "https://svgs.scryfall.io/sets/mh1.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 512,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "MH1",
+     "name": "Modern Horizons",
+     "type": "draft_innovation",
+     "count": 509
+    },
+    {
+     "code": "PMH1",
+     "name": "Modern Horizons Promos",
+     "type": "promo",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "war",
+   "name": "War of the Spark",
+   "released": "2019-05-03",
+   "icon": "https://svgs.scryfall.io/sets/war.svg?1794805200",
+   "type": "expansion",
+   "printings": 831,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "WAR",
+     "name": "War of the Spark",
+     "type": "expansion",
+     "count": 611
+    },
+    {
+     "code": "PWAR",
+     "name": "War of the Spark Promos",
+     "type": "promo",
+     "count": 220
+    }
+   ]
+  },
+  {
+   "code": "gk2",
+   "name": "RNA Guild Kit",
+   "released": "2019-02-15",
+   "icon": "https://svgs.scryfall.io/sets/rna.svg?1794805200",
+   "type": "box",
+   "printings": 133,
+   "coreNames": 123,
+   "sets": [
+    {
+     "code": "GK2",
+     "name": "RNA Guild Kit",
+     "type": "box",
+     "count": 133
+    }
+   ]
+  },
+  {
+   "code": "rna",
+   "name": "Ravnica Allegiance",
+   "released": "2019-01-25",
+   "icon": "https://svgs.scryfall.io/sets/rna.svg?1794805200",
+   "type": "expansion",
+   "printings": 661,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "RNA",
+     "name": "Ravnica Allegiance",
+     "type": "expansion",
+     "count": 537
+    },
+    {
+     "code": "PRNA",
+     "name": "Ravnica Allegiance Promos",
+     "type": "promo",
+     "count": 114
+    },
+    {
+     "code": "PRW2",
+     "name": "RNA Ravnica Weekend",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "uma",
+   "name": "Ultimate Masters",
+   "released": "2018-12-07",
+   "icon": "https://svgs.scryfall.io/sets/uma.svg?1794805200",
+   "type": "masters",
+   "printings": 548,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "UMA",
+     "name": "Ultimate Masters",
+     "type": "masters",
+     "count": 508
+    },
+    {
+     "code": "PUMA",
+     "name": "Ultimate Box Topper",
+     "type": "masterpiece",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "code": "gnt",
+   "name": "Game Night",
+   "released": "2018-11-16",
+   "icon": "https://svgs.scryfall.io/sets/gnt.svg?1794805200",
+   "type": "box",
+   "printings": 68,
+   "coreNames": 63,
+   "sets": [
+    {
+     "code": "GNT",
+     "name": "Game Night",
+     "type": "box",
+     "count": 68
+    }
+   ]
+  },
+  {
+   "code": "gk1",
+   "name": "GRN Guild Kit",
+   "released": "2018-11-02",
+   "icon": "https://svgs.scryfall.io/sets/grn.svg?1794805200",
+   "type": "box",
+   "printings": 127,
+   "coreNames": 117,
+   "sets": [
+    {
+     "code": "GK1",
+     "name": "GRN Guild Kit",
+     "type": "box",
+     "count": 127
+    }
+   ]
+  },
+  {
+   "code": "med",
+   "name": "Mythic Edition",
+   "released": "2018-10-05",
+   "icon": "https://svgs.scryfall.io/sets/med.svg?1794805200",
+   "type": "masterpiece",
+   "printings": 24,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "MED",
+     "name": "Mythic Edition",
+     "type": "masterpiece",
+     "count": 24
+    }
+   ]
+  },
+  {
+   "code": "grn",
+   "name": "Guilds of Ravnica",
+   "released": "2018-10-05",
+   "icon": "https://svgs.scryfall.io/sets/grn.svg?1794805200",
+   "type": "expansion",
+   "printings": 667,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "GRN",
+     "name": "Guilds of Ravnica",
+     "type": "expansion",
+     "count": 537
+    },
+    {
+     "code": "PGRN",
+     "name": "Guilds of Ravnica Promos",
+     "type": "promo",
+     "count": 120
+    },
+    {
+     "code": "PRWK",
+     "name": "GRN Ravnica Weekend",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "c18",
+   "name": "Commander 2018",
+   "released": "2018-08-10",
+   "icon": "https://svgs.scryfall.io/sets/c18.svg?1794805200",
+   "type": "commander",
+   "printings": 307,
+   "coreNames": 285,
+   "sets": [
+    {
+     "code": "C18",
+     "name": "Commander 2018",
+     "type": "commander",
+     "count": 307
+    }
+   ]
+  },
+  {
+   "code": "ph17",
+   "name": "2017 Heroes of the Realm",
+   "released": "2018-08-01",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 3,
+   "coreNames": 3,
+   "sets": [
+    {
+     "code": "PH17",
+     "name": "2017 Heroes of the Realm",
+     "type": "funny",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "m19",
+   "name": "Core Set 2019",
+   "released": "2018-07-13",
+   "icon": "https://svgs.scryfall.io/sets/m19.svg?1794805200",
+   "type": "core",
+   "printings": 716,
+   "coreNames": 265,
+   "sets": [
+    {
+     "code": "M19",
+     "name": "Core Set 2019",
+     "type": "core",
+     "count": 594
+    },
+    {
+     "code": "G18",
+     "name": "M19 Gift Pack",
+     "type": "box",
+     "count": 5
+    },
+    {
+     "code": "PM19",
+     "name": "Core Set 2019 Promos",
+     "type": "promo",
+     "count": 112
+    },
+    {
+     "code": "PSS3",
+     "name": "M19 Standard Showdown",
+     "type": "promo",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "gs1",
+   "name": "Global Series Jiang Yanggu & Mu Yanling",
+   "released": "2018-06-22",
+   "icon": "https://svgs.scryfall.io/sets/gs1.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 41,
+   "coreNames": 38,
+   "sets": [
+    {
+     "code": "GS1",
+     "name": "Global Series Jiang Yanggu & Mu Yanling",
+     "type": "duel_deck",
+     "count": 41
+    }
+   ]
+  },
+  {
+   "code": "ss1",
+   "name": "Signature Spellbook: Jace",
+   "released": "2018-06-15",
+   "icon": "https://svgs.scryfall.io/sets/ss1.svg?1794805200",
+   "type": "spellbook",
+   "printings": 16,
+   "coreNames": 8,
+   "sets": [
+    {
+     "code": "SS1",
+     "name": "Signature Spellbook: Jace",
+     "type": "spellbook",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "bbd",
+   "name": "Battlebond",
+   "released": "2018-06-08",
+   "icon": "https://svgs.scryfall.io/sets/bbd.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 530,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "BBD",
+     "name": "Battlebond",
+     "type": "draft_innovation",
+     "count": 508
+    },
+    {
+     "code": "PBBD",
+     "name": "Battlebond Promos",
+     "type": "promo",
+     "count": 22
+    }
+   ]
+  },
+  {
+   "code": "cm2",
+   "name": "Commander Anthology Volume II",
+   "released": "2018-06-08",
+   "icon": "https://svgs.scryfall.io/sets/cm2.svg?1794805200",
+   "type": "commander",
+   "printings": 312,
+   "coreNames": 266,
+   "sets": [
+    {
+     "code": "CM2",
+     "name": "Commander Anthology Volume II",
+     "type": "commander",
+     "count": 312
+    }
+   ]
+  },
+  {
+   "code": "dom",
+   "name": "Dominaria",
+   "released": "2018-04-27",
+   "icon": "https://svgs.scryfall.io/sets/dom.svg?1794805200",
+   "type": "expansion",
+   "printings": 689,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "DOM",
+     "name": "Dominaria",
+     "type": "expansion",
+     "count": 549
+    },
+    {
+     "code": "PDOM",
+     "name": "Dominaria Promos",
+     "type": "promo",
+     "count": 140
+    }
+   ]
+  },
+  {
+   "code": "ddu",
+   "name": "Duel Decks: Elves vs. Inventors",
+   "released": "2018-04-06",
+   "icon": "https://svgs.scryfall.io/sets/ddu.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 76,
+   "coreNames": 69,
+   "sets": [
+    {
+     "code": "DDU",
+     "name": "Duel Decks: Elves vs. Inventors",
+     "type": "duel_deck",
+     "count": 76
+    }
+   ]
+  },
+  {
+   "code": "a25",
+   "name": "Masters 25",
+   "released": "2018-03-16",
+   "icon": "https://svgs.scryfall.io/sets/a25.svg?1794805200",
+   "type": "masters",
+   "printings": 498,
+   "coreNames": 249,
+   "sets": [
+    {
+     "code": "A25",
+     "name": "Masters 25",
+     "type": "masters",
+     "count": 498
+    }
+   ]
+  },
+  {
+   "code": "rix",
+   "name": "Rivals of Ixalan",
+   "released": "2018-01-19",
+   "icon": "https://svgs.scryfall.io/sets/rix.svg?1794805200",
+   "type": "expansion",
+   "printings": 530,
+   "coreNames": 196,
+   "sets": [
+    {
+     "code": "RIX",
+     "name": "Rivals of Ixalan",
+     "type": "expansion",
+     "count": 401
+    },
+    {
+     "code": "PRIX",
+     "name": "Rivals of Ixalan Promos",
+     "type": "promo",
+     "count": 129
+    }
+   ]
+  },
+  {
+   "code": "ust",
+   "name": "Unstable",
+   "released": "2017-12-08",
+   "icon": "https://svgs.scryfall.io/sets/ust.svg?1794805200",
+   "type": "funny",
+   "printings": 537,
+   "coreNames": 203,
+   "sets": [
+    {
+     "code": "UST",
+     "name": "Unstable",
+     "type": "funny",
+     "count": 536
+    },
+    {
+     "code": "PUST",
+     "name": "Unstable Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "v17",
+   "name": "From the Vault: Transform",
+   "released": "2017-11-24",
+   "icon": "https://svgs.scryfall.io/sets/v17.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 16,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V17",
+     "name": "From the Vault: Transform",
+     "type": "from_the_vault",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "e02",
+   "name": "Explorers of Ixalan",
+   "released": "2017-11-24",
+   "icon": "https://svgs.scryfall.io/sets/e02.svg?1794805200",
+   "type": "box",
+   "printings": 48,
+   "coreNames": 47,
+   "sets": [
+    {
+     "code": "E02",
+     "name": "Explorers of Ixalan",
+     "type": "box",
+     "count": 48
+    }
+   ]
+  },
+  {
+   "code": "ima",
+   "name": "Iconic Masters",
+   "released": "2017-11-17",
+   "icon": "https://svgs.scryfall.io/sets/ima.svg?1794805200",
+   "type": "masters",
+   "printings": 498,
+   "coreNames": 249,
+   "sets": [
+    {
+     "code": "IMA",
+     "name": "Iconic Masters",
+     "type": "masters",
+     "count": 498
+    }
+   ]
+  },
+  {
+   "code": "ddt",
+   "name": "Duel Decks: Merfolk vs. Goblins",
+   "released": "2017-10-24",
+   "icon": "https://svgs.scryfall.io/sets/ddt.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 63,
+   "coreNames": 55,
+   "sets": [
+    {
+     "code": "DDT",
+     "name": "Duel Decks: Merfolk vs. Goblins",
+     "type": "duel_deck",
+     "count": 63
+    }
+   ]
+  },
+  {
+   "code": "g17",
+   "name": "2017 Gift Pack",
+   "released": "2017-10-20",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "box",
+   "printings": 5,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "G17",
+     "name": "2017 Gift Pack",
+     "type": "box",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "xln",
+   "name": "Ixalan",
+   "released": "2017-09-29",
+   "icon": "https://svgs.scryfall.io/sets/xln.svg?1794805200",
+   "type": "expansion",
+   "printings": 740,
+   "coreNames": 264,
+   "sets": [
+    {
+     "code": "XLN",
+     "name": "Ixalan",
+     "type": "expansion",
+     "count": 568
+    },
+    {
+     "code": "PSS2",
+     "name": "XLN Standard Showdown",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "PXLN",
+     "name": "Ixalan Promos",
+     "type": "promo",
+     "count": 157
+    },
+    {
+     "code": "PXTC",
+     "name": "XLN Treasure Chest",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "phtr",
+   "name": "2016 Heroes of the Realm",
+   "released": "2017-09-20",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 3,
+   "coreNames": 3,
+   "sets": [
+    {
+     "code": "PHTR",
+     "name": "2016 Heroes of the Realm",
+     "type": "funny",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "h17",
+   "name": "HasCon 2017",
+   "released": "2017-09-20",
+   "icon": "https://svgs.scryfall.io/sets/h17.svg?1794805200",
+   "type": "funny",
+   "printings": 4,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "H17",
+     "name": "HasCon 2017",
+     "type": "funny",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "c17",
+   "name": "Commander 2017",
+   "released": "2017-08-25",
+   "icon": "https://svgs.scryfall.io/sets/c17.svg?1794805200",
+   "type": "commander",
+   "printings": 309,
+   "coreNames": 287,
+   "sets": [
+    {
+     "code": "C17",
+     "name": "Commander 2017",
+     "type": "commander",
+     "count": 309
+    }
+   ]
+  },
+  {
+   "code": "hou",
+   "name": "Hour of Devastation",
+   "released": "2017-07-14",
+   "icon": "https://svgs.scryfall.io/sets/hou.svg?1794805200",
+   "type": "expansion",
+   "printings": 474,
+   "coreNames": 189,
+   "sets": [
+    {
+     "code": "HOU",
+     "name": "Hour of Devastation",
+     "type": "expansion",
+     "count": 408
+    },
+    {
+     "code": "PHOU",
+     "name": "Hour of Devastation Promos",
+     "type": "promo",
+     "count": 66
+    }
+   ]
+  },
+  {
+   "code": "e01",
+   "name": "Archenemy: Nicol Bolas",
+   "released": "2017-06-16",
+   "icon": "https://svgs.scryfall.io/sets/e01.svg?1794805200",
+   "type": "archenemy",
+   "printings": 126,
+   "coreNames": 101,
+   "sets": [
+    {
+     "code": "E01",
+     "name": "Archenemy: Nicol Bolas",
+     "type": "archenemy",
+     "count": 106
+    },
+    {
+     "code": "OE01",
+     "name": "Archenemy: Nicol Bolas Schemes",
+     "type": "archenemy",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "code": "cma",
+   "name": "Commander Anthology",
+   "released": "2017-06-09",
+   "icon": "https://svgs.scryfall.io/sets/cma.svg?1794805200",
+   "type": "commander",
+   "printings": 320,
+   "coreNames": 285,
+   "sets": [
+    {
+     "code": "CMA",
+     "name": "Commander Anthology",
+     "type": "commander",
+     "count": 320
+    }
+   ]
+  },
+  {
+   "code": "akh",
+   "name": "Amonkhet",
+   "released": "2017-04-28",
+   "icon": "https://svgs.scryfall.io/sets/akh.svg?1794805200",
+   "type": "expansion",
+   "printings": 691,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "AKH",
+     "name": "Amonkhet",
+     "type": "expansion",
+     "count": 556
+    },
+    {
+     "code": "MP2",
+     "name": "Amonkhet Invocations",
+     "type": "masterpiece",
+     "count": 54
+    },
+    {
+     "code": "PAKH",
+     "name": "Amonkhet Promos",
+     "type": "promo",
+     "count": 81
+    }
+   ]
+  },
+  {
+   "code": "w17",
+   "name": "Welcome Deck 2017",
+   "released": "2017-04-15",
+   "icon": "https://svgs.scryfall.io/sets/w17.svg?1794805200",
+   "type": "starter",
+   "printings": 30,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "W17",
+     "name": "Welcome Deck 2017",
+     "type": "starter",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "code": "dds",
+   "name": "Duel Decks: Mind vs. Might",
+   "released": "2017-03-31",
+   "icon": "https://svgs.scryfall.io/sets/dds.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 65,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "DDS",
+     "name": "Duel Decks: Mind vs. Might",
+     "type": "duel_deck",
+     "count": 65
+    }
+   ]
+  },
+  {
+   "code": "mm3",
+   "name": "Modern Masters 2017",
+   "released": "2017-03-17",
+   "icon": "https://svgs.scryfall.io/sets/mm3.svg?1794805200",
+   "type": "masters",
+   "printings": 498,
+   "coreNames": 249,
+   "sets": [
+    {
+     "code": "MM3",
+     "name": "Modern Masters 2017",
+     "type": "masters",
+     "count": 498
+    }
+   ]
+  },
+  {
+   "code": "aer",
+   "name": "Aether Revolt",
+   "released": "2017-01-20",
+   "icon": "https://svgs.scryfall.io/sets/aer.svg?1794805200",
+   "type": "expansion",
+   "printings": 450,
+   "coreNames": 184,
+   "sets": [
+    {
+     "code": "AER",
+     "name": "Aether Revolt",
+     "type": "expansion",
+     "count": 378
+    },
+    {
+     "code": "PAER",
+     "name": "Aether Revolt Promos",
+     "type": "promo",
+     "count": 72
+    }
+   ]
+  },
+  {
+   "code": "pca",
+   "name": "Planechase Anthology",
+   "released": "2016-11-25",
+   "icon": "https://svgs.scryfall.io/sets/pca.svg?1794805200",
+   "type": "planechase",
+   "printings": 242,
+   "coreNames": 136,
+   "sets": [
+    {
+     "code": "PCA",
+     "name": "Planechase Anthology",
+     "type": "planechase",
+     "count": 156
+    },
+    {
+     "code": "OPCA",
+     "name": "Planechase Anthology Planes",
+     "type": "planechase",
+     "count": 86
+    }
+   ]
+  },
+  {
+   "code": "c16",
+   "name": "Commander 2016",
+   "released": "2016-11-11",
+   "icon": "https://svgs.scryfall.io/sets/c16.svg?1794805200",
+   "type": "commander",
+   "printings": 351,
+   "coreNames": 321,
+   "sets": [
+    {
+     "code": "C16",
+     "name": "Commander 2016",
+     "type": "commander",
+     "count": 351
+    }
+   ]
+  },
+  {
+   "code": "kld",
+   "name": "Kaladesh",
+   "released": "2016-09-30",
+   "icon": "https://svgs.scryfall.io/sets/kld.svg?1794805200",
+   "type": "expansion",
+   "printings": 684,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "KLD",
+     "name": "Kaladesh",
+     "type": "expansion",
+     "count": 538
+    },
+    {
+     "code": "MPS",
+     "name": "Kaladesh Inventions",
+     "type": "masterpiece",
+     "count": 54
+    },
+    {
+     "code": "PKLD",
+     "name": "Kaladesh Promos",
+     "type": "promo",
+     "count": 92
+    }
+   ]
+  },
+  {
+   "code": "ddr",
+   "name": "Duel Decks: Nissa vs. Ob Nixilis",
+   "released": "2016-09-02",
+   "icon": "https://svgs.scryfall.io/sets/ddr.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 76,
+   "coreNames": 63,
+   "sets": [
+    {
+     "code": "DDR",
+     "name": "Duel Decks: Nissa vs. Ob Nixilis",
+     "type": "duel_deck",
+     "count": 76
+    }
+   ]
+  },
+  {
+   "code": "cn2",
+   "name": "Conspiracy: Take the Crown",
+   "released": "2016-08-26",
+   "icon": "https://svgs.scryfall.io/sets/cn2.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 442,
+   "coreNames": 221,
+   "sets": [
+    {
+     "code": "CN2",
+     "name": "Conspiracy: Take the Crown",
+     "type": "draft_innovation",
+     "count": 442
+    }
+   ]
+  },
+  {
+   "code": "v16",
+   "name": "From the Vault: Lore",
+   "released": "2016-08-19",
+   "icon": "https://svgs.scryfall.io/sets/v16.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 16,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V16",
+     "name": "From the Vault: Lore",
+     "type": "from_the_vault",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "emn",
+   "name": "Eldritch Moon",
+   "released": "2016-07-22",
+   "icon": "https://svgs.scryfall.io/sets/emn.svg?1794805200",
+   "type": "expansion",
+   "printings": 496,
+   "coreNames": 205,
+   "sets": [
+    {
+     "code": "EMN",
+     "name": "Eldritch Moon",
+     "type": "expansion",
+     "count": 416
+    },
+    {
+     "code": "PEMN",
+     "name": "Eldritch Moon Promos",
+     "type": "promo",
+     "count": 80
+    }
+   ]
+  },
+  {
+   "code": "ema",
+   "name": "Eternal Masters",
+   "released": "2016-06-10",
+   "icon": "https://svgs.scryfall.io/sets/ema.svg?1794805200",
+   "type": "masters",
+   "printings": 498,
+   "coreNames": 249,
+   "sets": [
+    {
+     "code": "EMA",
+     "name": "Eternal Masters",
+     "type": "masters",
+     "count": 498
+    }
+   ]
+  },
+  {
+   "code": "soi",
+   "name": "Shadows over Innistrad",
+   "released": "2016-04-08",
+   "icon": "https://svgs.scryfall.io/sets/soi.svg?1794805200",
+   "type": "expansion",
+   "printings": 684,
+   "coreNames": 287,
+   "sets": [
+    {
+     "code": "SOI",
+     "name": "Shadows over Innistrad",
+     "type": "expansion",
+     "count": 593
+    },
+    {
+     "code": "PSOI",
+     "name": "Shadows over Innistrad Promos",
+     "type": "promo",
+     "count": 91
+    }
+   ]
+  },
+  {
+   "code": "w16",
+   "name": "Welcome Deck 2016",
+   "released": "2016-04-08",
+   "icon": "https://svgs.scryfall.io/sets/w16.svg?1794805200",
+   "type": "starter",
+   "printings": 16,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "W16",
+     "name": "Welcome Deck 2016",
+     "type": "starter",
+     "count": 16
+    }
+   ]
+  },
+  {
+   "code": "ddq",
+   "name": "Duel Decks: Blessed vs. Cursed",
+   "released": "2016-02-26",
+   "icon": "https://svgs.scryfall.io/sets/ddq.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 80,
+   "coreNames": 67,
+   "sets": [
+    {
+     "code": "DDQ",
+     "name": "Duel Decks: Blessed vs. Cursed",
+     "type": "duel_deck",
+     "count": 80
+    }
+   ]
+  },
+  {
+   "code": "ogw",
+   "name": "Oath of the Gatewatch",
+   "released": "2016-01-22",
+   "icon": "https://svgs.scryfall.io/sets/ogw.svg?1794805200",
+   "type": "expansion",
+   "printings": 437,
+   "coreNames": 183,
+   "sets": [
+    {
+     "code": "OGW",
+     "name": "Oath of the Gatewatch",
+     "type": "expansion",
+     "count": 370
+    },
+    {
+     "code": "POGW",
+     "name": "Oath of the Gatewatch Promos",
+     "type": "promo",
+     "count": 67
+    }
+   ]
+  },
+  {
+   "code": "c15",
+   "name": "Commander 2015",
+   "released": "2015-11-13",
+   "icon": "https://svgs.scryfall.io/sets/c15.svg?1794805200",
+   "type": "commander",
+   "printings": 342,
+   "coreNames": 327,
+   "sets": [
+    {
+     "code": "C15",
+     "name": "Commander 2015",
+     "type": "commander",
+     "count": 342
+    }
+   ]
+  },
+  {
+   "code": "bfz",
+   "name": "Battle for Zendikar",
+   "released": "2015-10-02",
+   "icon": "https://svgs.scryfall.io/sets/bfz.svg?1794805200",
+   "type": "expansion",
+   "printings": 724,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "BFZ",
+     "name": "Battle for Zendikar",
+     "type": "expansion",
+     "count": 573
+    },
+    {
+     "code": "EXP",
+     "name": "Zendikar Expeditions",
+     "type": "masterpiece",
+     "count": 45
+    },
+    {
+     "code": "PBFZ",
+     "name": "Battle for Zendikar Promos",
+     "type": "promo",
+     "count": 101
+    },
+    {
+     "code": "PSS1",
+     "name": "BFZ Standard Series",
+     "type": "promo",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "ddp",
+   "name": "Duel Decks: Zendikar vs. Eldrazi",
+   "released": "2015-08-28",
+   "icon": "https://svgs.scryfall.io/sets/ddp.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 80,
+   "coreNames": 66,
+   "sets": [
+    {
+     "code": "DDP",
+     "name": "Duel Decks: Zendikar vs. Eldrazi",
+     "type": "duel_deck",
+     "count": 80
+    }
+   ]
+  },
+  {
+   "code": "v15",
+   "name": "From the Vault: Angels",
+   "released": "2015-08-21",
+   "icon": "https://svgs.scryfall.io/sets/v15.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 15,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V15",
+     "name": "From the Vault: Angels",
+     "type": "from_the_vault",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "code": "ori",
+   "name": "Magic Origins",
+   "released": "2015-07-17",
+   "icon": "https://svgs.scryfall.io/sets/ori.svg?1794805200",
+   "type": "core",
+   "printings": 624,
+   "coreNames": 257,
+   "sets": [
+    {
+     "code": "ORI",
+     "name": "Magic Origins",
+     "type": "core",
+     "count": 560
+    },
+    {
+     "code": "CP3",
+     "name": "Magic Origins Clash Pack",
+     "type": "starter",
+     "count": 6
+    },
+    {
+     "code": "PORI",
+     "name": "Magic Origins Promos",
+     "type": "promo",
+     "count": 58
+    }
+   ]
+  },
+  {
+   "code": "mm2",
+   "name": "Modern Masters 2015",
+   "released": "2015-05-22",
+   "icon": "https://svgs.scryfall.io/sets/mm2.svg?1794805200",
+   "type": "masters",
+   "printings": 498,
+   "coreNames": 249,
+   "sets": [
+    {
+     "code": "MM2",
+     "name": "Modern Masters 2015",
+     "type": "masters",
+     "count": 498
+    }
+   ]
+  },
+  {
+   "code": "dtk",
+   "name": "Dragons of Tarkir",
+   "released": "2015-03-27",
+   "icon": "https://svgs.scryfall.io/sets/dtk.svg?1794805200",
+   "type": "expansion",
+   "printings": 585,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "DTK",
+     "name": "Dragons of Tarkir",
+     "type": "expansion",
+     "count": 528
+    },
+    {
+     "code": "PDTK",
+     "name": "Dragons of Tarkir Promos",
+     "type": "promo",
+     "count": 53
+    },
+    {
+     "code": "PTKDF",
+     "name": "Tarkir Dragonfury",
+     "type": "promo",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "ddo",
+   "name": "Duel Decks: Elspeth vs. Kiora",
+   "released": "2015-02-27",
+   "icon": "https://svgs.scryfall.io/sets/ddo.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 67,
+   "coreNames": 56,
+   "sets": [
+    {
+     "code": "DDO",
+     "name": "Duel Decks: Elspeth vs. Kiora",
+     "type": "duel_deck",
+     "count": 67
+    }
+   ]
+  },
+  {
+   "code": "frf",
+   "name": "Fate Reforged",
+   "released": "2015-01-23",
+   "icon": "https://svgs.scryfall.io/sets/frf.svg?1794805200",
+   "type": "expansion",
+   "printings": 448,
+   "coreNames": 180,
+   "sets": [
+    {
+     "code": "FRF",
+     "name": "Fate Reforged",
+     "type": "expansion",
+     "count": 370
+    },
+    {
+     "code": "CP2",
+     "name": "Fate Reforged Clash Pack",
+     "type": "starter",
+     "count": 6
+    },
+    {
+     "code": "PFRF",
+     "name": "Fate Reforged Promos",
+     "type": "promo",
+     "count": 46
+    },
+    {
+     "code": "UGIN",
+     "name": "Ugin's Fate",
+     "type": "promo",
+     "count": 26
+    }
+   ]
+  },
+  {
+   "code": "jvc",
+   "name": "Duel Decks Anthology: Jace vs. Chandra",
+   "released": "2014-12-05",
+   "icon": "https://svgs.scryfall.io/sets/dd2.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 62,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "JVC",
+     "name": "Duel Decks Anthology: Jace vs. Chandra",
+     "type": "duel_deck",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "code": "evg",
+   "name": "Duel Decks Anthology: Elves vs. Goblins",
+   "released": "2014-12-05",
+   "icon": "https://svgs.scryfall.io/sets/dd1.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 62,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "EVG",
+     "name": "Duel Decks Anthology: Elves vs. Goblins",
+     "type": "duel_deck",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "code": "dvd",
+   "name": "Duel Decks Anthology: Divine vs. Demonic",
+   "released": "2014-12-05",
+   "icon": "https://svgs.scryfall.io/sets/ddc.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 62,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "DVD",
+     "name": "Duel Decks Anthology: Divine vs. Demonic",
+     "type": "duel_deck",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "code": "gvl",
+   "name": "Duel Decks Anthology: Garruk vs. Liliana",
+   "released": "2014-12-05",
+   "icon": "https://svgs.scryfall.io/sets/ddd.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 63,
+   "coreNames": 55,
+   "sets": [
+    {
+     "code": "GVL",
+     "name": "Duel Decks Anthology: Garruk vs. Liliana",
+     "type": "duel_deck",
+     "count": 63
+    }
+   ]
+  },
+  {
+   "code": "c14",
+   "name": "Commander 2014",
+   "released": "2014-11-07",
+   "icon": "https://svgs.scryfall.io/sets/c14.svg?1794805200",
+   "type": "commander",
+   "printings": 337,
+   "coreNames": 322,
+   "sets": [
+    {
+     "code": "C14",
+     "name": "Commander 2014",
+     "type": "commander",
+     "count": 337
+    }
+   ]
+  },
+  {
+   "code": "ktk",
+   "name": "Khans of Tarkir",
+   "released": "2014-09-26",
+   "icon": "https://svgs.scryfall.io/sets/ktk.svg?1794805200",
+   "type": "expansion",
+   "printings": 624,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "KTK",
+     "name": "Khans of Tarkir",
+     "type": "expansion",
+     "count": 562
+    },
+    {
+     "code": "PKTK",
+     "name": "Khans of Tarkir Promos",
+     "type": "promo",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "code": "ddn",
+   "name": "Duel Decks: Speed vs. Cunning",
+   "released": "2014-09-05",
+   "icon": "https://svgs.scryfall.io/sets/ddn.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 82,
+   "coreNames": 69,
+   "sets": [
+    {
+     "code": "DDN",
+     "name": "Duel Decks: Speed vs. Cunning",
+     "type": "duel_deck",
+     "count": 82
+    }
+   ]
+  },
+  {
+   "code": "v14",
+   "name": "From the Vault: Annihilation",
+   "released": "2014-08-22",
+   "icon": "https://svgs.scryfall.io/sets/v14.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 15,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V14",
+     "name": "From the Vault: Annihilation",
+     "type": "from_the_vault",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "code": "m15",
+   "name": "Magic 2015",
+   "released": "2014-07-18",
+   "icon": "https://svgs.scryfall.io/sets/m15.svg?1794805200",
+   "type": "core",
+   "printings": 577,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "M15",
+     "name": "Magic 2015",
+     "type": "core",
+     "count": 553
+    },
+    {
+     "code": "CP1",
+     "name": "Magic 2015 Clash Pack",
+     "type": "starter",
+     "count": 6
+    },
+    {
+     "code": "PM15",
+     "name": "Magic 2015 Promos",
+     "type": "promo",
+     "count": 18
+    }
+   ]
+  },
+  {
+   "code": "cns",
+   "name": "Conspiracy",
+   "released": "2014-06-06",
+   "icon": "https://svgs.scryfall.io/sets/cns.svg?1794805200",
+   "type": "draft_innovation",
+   "printings": 421,
+   "coreNames": 210,
+   "sets": [
+    {
+     "code": "CNS",
+     "name": "Conspiracy",
+     "type": "draft_innovation",
+     "count": 420
+    },
+    {
+     "code": "PCNS",
+     "name": "Conspiracy Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "md1",
+   "name": "Modern Event Deck 2014",
+   "released": "2014-05-30",
+   "icon": "https://svgs.scryfall.io/sets/md1.svg?1794805200",
+   "type": "box",
+   "printings": 26,
+   "coreNames": 26,
+   "sets": [
+    {
+     "code": "MD1",
+     "name": "Modern Event Deck 2014",
+     "type": "box",
+     "count": 26
+    }
+   ]
+  },
+  {
+   "code": "jou",
+   "name": "Journey into Nyx",
+   "released": "2014-05-02",
+   "icon": "https://svgs.scryfall.io/sets/jou.svg?1794805200",
+   "type": "expansion",
+   "printings": 340,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "JOU",
+     "name": "Journey into Nyx",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "PJOU",
+     "name": "Journey into Nyx Promos",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "ddm",
+   "name": "Duel Decks: Jace vs. Vraska",
+   "released": "2014-03-14",
+   "icon": "https://svgs.scryfall.io/sets/ddm.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 88,
+   "coreNames": 74,
+   "sets": [
+    {
+     "code": "DDM",
+     "name": "Duel Decks: Jace vs. Vraska",
+     "type": "duel_deck",
+     "count": 88
+    }
+   ]
+  },
+  {
+   "code": "bng",
+   "name": "Born of the Gods",
+   "released": "2014-02-07",
+   "icon": "https://svgs.scryfall.io/sets/bng.svg?1794805200",
+   "type": "expansion",
+   "printings": 339,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "BNG",
+     "name": "Born of the Gods",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "PBNG",
+     "name": "Born of the Gods Promos",
+     "type": "promo",
+     "count": 9
+    }
+   ]
+  },
+  {
+   "code": "c13",
+   "name": "Commander 2013",
+   "released": "2013-11-01",
+   "icon": "https://svgs.scryfall.io/sets/c13.svg?1794805200",
+   "type": "commander",
+   "printings": 356,
+   "coreNames": 341,
+   "sets": [
+    {
+     "code": "C13",
+     "name": "Commander 2013",
+     "type": "commander",
+     "count": 356
+    }
+   ]
+  },
+  {
+   "code": "ths",
+   "name": "Theros",
+   "released": "2013-09-27",
+   "icon": "https://svgs.scryfall.io/sets/ths.svg?1794805200",
+   "type": "expansion",
+   "printings": 508,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "THS",
+     "name": "Theros",
+     "type": "expansion",
+     "count": 498
+    },
+    {
+     "code": "PTHS",
+     "name": "Theros Promos",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "ddl",
+   "name": "Duel Decks: Heroes vs. Monsters",
+   "released": "2013-09-06",
+   "icon": "https://svgs.scryfall.io/sets/ddl.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 81,
+   "coreNames": 66,
+   "sets": [
+    {
+     "code": "DDL",
+     "name": "Duel Decks: Heroes vs. Monsters",
+     "type": "duel_deck",
+     "count": 81
+    }
+   ]
+  },
+  {
+   "code": "v13",
+   "name": "From the Vault: Twenty",
+   "released": "2013-08-23",
+   "icon": "https://svgs.scryfall.io/sets/v13.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 20,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V13",
+     "name": "From the Vault: Twenty",
+     "type": "from_the_vault",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "code": "m14",
+   "name": "Magic 2014",
+   "released": "2013-07-19",
+   "icon": "https://svgs.scryfall.io/sets/m14.svg?1794805200",
+   "type": "core",
+   "printings": 504,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "M14",
+     "name": "Magic 2014",
+     "type": "core",
+     "count": 498
+    },
+    {
+     "code": "PM14",
+     "name": "Magic 2014 Promos",
+     "type": "promo",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "code": "mma",
+   "name": "Modern Masters",
+   "released": "2013-06-07",
+   "icon": "https://svgs.scryfall.io/sets/mma.svg?1794805200",
+   "type": "masters",
+   "printings": 458,
+   "coreNames": 229,
+   "sets": [
+    {
+     "code": "MMA",
+     "name": "Modern Masters",
+     "type": "masters",
+     "count": 458
+    }
+   ]
+  },
+  {
+   "code": "dgm",
+   "name": "Dragon's Maze",
+   "released": "2013-05-03",
+   "icon": "https://svgs.scryfall.io/sets/dgm.svg?1794805200",
+   "type": "expansion",
+   "printings": 318,
+   "coreNames": 156,
+   "sets": [
+    {
+     "code": "DGM",
+     "name": "Dragon's Maze",
+     "type": "expansion",
+     "count": 312
+    },
+    {
+     "code": "PDGM",
+     "name": "Dragon's Maze Promos",
+     "type": "promo",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "code": "ddk",
+   "name": "Duel Decks: Sorin vs. Tibalt",
+   "released": "2013-03-15",
+   "icon": "https://svgs.scryfall.io/sets/ddk.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 80,
+   "coreNames": 69,
+   "sets": [
+    {
+     "code": "DDK",
+     "name": "Duel Decks: Sorin vs. Tibalt",
+     "type": "duel_deck",
+     "count": 80
+    }
+   ]
+  },
+  {
+   "code": "gtc",
+   "name": "Gatecrash",
+   "released": "2013-02-01",
+   "icon": "https://svgs.scryfall.io/sets/gtc.svg?1794805200",
+   "type": "expansion",
+   "printings": 508,
+   "coreNames": 249,
+   "sets": [
+    {
+     "code": "GTC",
+     "name": "Gatecrash",
+     "type": "expansion",
+     "count": 498
+    },
+    {
+     "code": "PGTC",
+     "name": "Gatecrash Promos",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "cm1",
+   "name": "Commander's Arsenal",
+   "released": "2012-11-02",
+   "icon": "https://svgs.scryfall.io/sets/cm1.svg?1794805200",
+   "type": "arsenal",
+   "printings": 18,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "CM1",
+     "name": "Commander's Arsenal",
+     "type": "arsenal",
+     "count": 18
+    }
+   ]
+  },
+  {
+   "code": "rtr",
+   "name": "Return to Ravnica",
+   "released": "2012-10-05",
+   "icon": "https://svgs.scryfall.io/sets/rtr.svg?1794805200",
+   "type": "expansion",
+   "printings": 558,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "RTR",
+     "name": "Return to Ravnica",
+     "type": "expansion",
+     "count": 548
+    },
+    {
+     "code": "PRTR",
+     "name": "Return to Ravnica Promos",
+     "type": "promo",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "ddj",
+   "name": "Duel Decks: Izzet vs. Golgari",
+   "released": "2012-09-07",
+   "icon": "https://svgs.scryfall.io/sets/ddj.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 90,
+   "coreNames": 76,
+   "sets": [
+    {
+     "code": "DDJ",
+     "name": "Duel Decks: Izzet vs. Golgari",
+     "type": "duel_deck",
+     "count": 90
+    }
+   ]
+  },
+  {
+   "code": "v12",
+   "name": "From the Vault: Realms",
+   "released": "2012-08-31",
+   "icon": "https://svgs.scryfall.io/sets/v12.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 15,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V12",
+     "name": "From the Vault: Realms",
+     "type": "from_the_vault",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "code": "m13",
+   "name": "Magic 2013",
+   "released": "2012-07-13",
+   "icon": "https://svgs.scryfall.io/sets/m13.svg?1794805200",
+   "type": "core",
+   "printings": 504,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "M13",
+     "name": "Magic 2013",
+     "type": "core",
+     "count": 498
+    },
+    {
+     "code": "PM13",
+     "name": "Magic 2013 Promos",
+     "type": "promo",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "code": "pc2",
+   "name": "Planechase 2012",
+   "released": "2012-06-01",
+   "icon": "https://svgs.scryfall.io/sets/pc2.svg?1794805200",
+   "type": "planechase",
+   "printings": 196,
+   "coreNames": 136,
+   "sets": [
+    {
+     "code": "PC2",
+     "name": "Planechase 2012",
+     "type": "planechase",
+     "count": 156
+    },
+    {
+     "code": "OPC2",
+     "name": "Planechase 2012 Planes",
+     "type": "planechase",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "code": "avr",
+   "name": "Avacyn Restored",
+   "released": "2012-05-04",
+   "icon": "https://svgs.scryfall.io/sets/avr.svg?1794805200",
+   "type": "expansion",
+   "printings": 494,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "AVR",
+     "name": "Avacyn Restored",
+     "type": "expansion",
+     "count": 488
+    },
+    {
+     "code": "PAVR",
+     "name": "Avacyn Restored Promos",
+     "type": "promo",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "code": "ddi",
+   "name": "Duel Decks: Venser vs. Koth",
+   "released": "2012-03-30",
+   "icon": "https://svgs.scryfall.io/sets/ddi.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 77,
+   "coreNames": 68,
+   "sets": [
+    {
+     "code": "DDI",
+     "name": "Duel Decks: Venser vs. Koth",
+     "type": "duel_deck",
+     "count": 77
+    }
+   ]
+  },
+  {
+   "code": "dka",
+   "name": "Dark Ascension",
+   "released": "2012-02-03",
+   "icon": "https://svgs.scryfall.io/sets/dka.svg?1794805200",
+   "type": "expansion",
+   "printings": 321,
+   "coreNames": 158,
+   "sets": [
+    {
+     "code": "DKA",
+     "name": "Dark Ascension",
+     "type": "expansion",
+     "count": 316
+    },
+    {
+     "code": "PDKA",
+     "name": "Dark Ascension Promos",
+     "type": "promo",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "pd3",
+   "name": "Premium Deck Series: Graveborn",
+   "released": "2011-11-18",
+   "icon": "https://svgs.scryfall.io/sets/pd3.svg?1794805200",
+   "type": "premium_deck",
+   "printings": 30,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PD3",
+     "name": "Premium Deck Series: Graveborn",
+     "type": "premium_deck",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "code": "isd",
+   "name": "Innistrad",
+   "released": "2011-09-30",
+   "icon": "https://svgs.scryfall.io/sets/isd.svg?1794805200",
+   "type": "expansion",
+   "printings": 533,
+   "coreNames": 254,
+   "sets": [
+    {
+     "code": "ISD",
+     "name": "Innistrad",
+     "type": "expansion",
+     "count": 528
+    },
+    {
+     "code": "PISD",
+     "name": "Innistrad Promos",
+     "type": "promo",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "ddh",
+   "name": "Duel Decks: Ajani vs. Nicol Bolas",
+   "released": "2011-09-02",
+   "icon": "https://svgs.scryfall.io/sets/ddh.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 80,
+   "coreNames": 75,
+   "sets": [
+    {
+     "code": "DDH",
+     "name": "Duel Decks: Ajani vs. Nicol Bolas",
+     "type": "duel_deck",
+     "count": 80
+    }
+   ]
+  },
+  {
+   "code": "v11",
+   "name": "From the Vault: Legends",
+   "released": "2011-08-26",
+   "icon": "https://svgs.scryfall.io/sets/v11.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 15,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V11",
+     "name": "From the Vault: Legends",
+     "type": "from_the_vault",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "code": "m12",
+   "name": "Magic 2012",
+   "released": "2011-07-15",
+   "icon": "https://svgs.scryfall.io/sets/m12.svg?1794805200",
+   "type": "core",
+   "printings": 501,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "M12",
+     "name": "Magic 2012",
+     "type": "core",
+     "count": 498
+    },
+    {
+     "code": "PM12",
+     "name": "Magic 2012 Promos",
+     "type": "promo",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "cmd",
+   "name": "Commander 2011",
+   "released": "2011-06-17",
+   "icon": "https://svgs.scryfall.io/sets/cmd.svg?1794805200",
+   "type": "commander",
+   "printings": 318,
+   "coreNames": 303,
+   "sets": [
+    {
+     "code": "CMD",
+     "name": "Commander 2011",
+     "type": "commander",
+     "count": 318
+    }
+   ]
+  },
+  {
+   "code": "nph",
+   "name": "New Phyrexia",
+   "released": "2011-05-13",
+   "icon": "https://svgs.scryfall.io/sets/nph.svg?1794805200",
+   "type": "expansion",
+   "printings": 354,
+   "coreNames": 170,
+   "sets": [
+    {
+     "code": "NPH",
+     "name": "New Phyrexia",
+     "type": "expansion",
+     "count": 350
+    },
+    {
+     "code": "PNPH",
+     "name": "New Phyrexia Promos",
+     "type": "promo",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "ddg",
+   "name": "Duel Decks: Knights vs. Dragons",
+   "released": "2011-04-01",
+   "icon": "https://svgs.scryfall.io/sets/ddg.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 81,
+   "coreNames": 70,
+   "sets": [
+    {
+     "code": "DDG",
+     "name": "Duel Decks: Knights vs. Dragons",
+     "type": "duel_deck",
+     "count": 81
+    }
+   ]
+  },
+  {
+   "code": "mbs",
+   "name": "Mirrodin Besieged",
+   "released": "2011-02-04",
+   "icon": "https://svgs.scryfall.io/sets/mbs.svg?1794805200",
+   "type": "expansion",
+   "printings": 314,
+   "coreNames": 150,
+   "sets": [
+    {
+     "code": "MBS",
+     "name": "Mirrodin Besieged",
+     "type": "expansion",
+     "count": 310
+    },
+    {
+     "code": "PMBS",
+     "name": "Mirrodin Besieged Promos",
+     "type": "promo",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "ps11",
+   "name": "Salvat 2011",
+   "released": "2011-01-01",
+   "icon": "https://svgs.scryfall.io/sets/psal.svg?1794805200",
+   "type": "box",
+   "printings": 224,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PS11",
+     "name": "Salvat 2011",
+     "type": "box",
+     "count": 224
+    }
+   ]
+  },
+  {
+   "code": "pd2",
+   "name": "Premium Deck Series: Fire and Lightning",
+   "released": "2010-11-19",
+   "icon": "https://svgs.scryfall.io/sets/pd2.svg?1794805200",
+   "type": "premium_deck",
+   "printings": 34,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PD2",
+     "name": "Premium Deck Series: Fire and Lightning",
+     "type": "premium_deck",
+     "count": 34
+    }
+   ]
+  },
+  {
+   "code": "som",
+   "name": "Scars of Mirrodin",
+   "released": "2010-10-01",
+   "icon": "https://svgs.scryfall.io/sets/som.svg?1794805200",
+   "type": "expansion",
+   "printings": 502,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "SOM",
+     "name": "Scars of Mirrodin",
+     "type": "expansion",
+     "count": 498
+    },
+    {
+     "code": "PSOM",
+     "name": "Scars of Mirrodin Promos",
+     "type": "promo",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "ddf",
+   "name": "Duel Decks: Elspeth vs. Tezzeret",
+   "released": "2010-09-03",
+   "icon": "https://svgs.scryfall.io/sets/ddf.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 79,
+   "coreNames": 71,
+   "sets": [
+    {
+     "code": "DDF",
+     "name": "Duel Decks: Elspeth vs. Tezzeret",
+     "type": "duel_deck",
+     "count": 79
+    }
+   ]
+  },
+  {
+   "code": "v10",
+   "name": "From the Vault: Relics",
+   "released": "2010-08-27",
+   "icon": "https://svgs.scryfall.io/sets/v10.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 15,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V10",
+     "name": "From the Vault: Relics",
+     "type": "from_the_vault",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "code": "m11",
+   "name": "Magic 2011",
+   "released": "2010-07-16",
+   "icon": "https://svgs.scryfall.io/sets/m11.svg?1794805200",
+   "type": "core",
+   "printings": 504,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "M11",
+     "name": "Magic 2011",
+     "type": "core",
+     "count": 498
+    },
+    {
+     "code": "PM11",
+     "name": "Magic 2011 Promos",
+     "type": "promo",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "code": "arc",
+   "name": "Archenemy",
+   "released": "2010-06-18",
+   "icon": "https://svgs.scryfall.io/sets/arc.svg?1794805200",
+   "type": "archenemy",
+   "printings": 195,
+   "coreNames": 141,
+   "sets": [
+    {
+     "code": "ARC",
+     "name": "Archenemy",
+     "type": "archenemy",
+     "count": 150
+    },
+    {
+     "code": "OARC",
+     "name": "Archenemy Schemes",
+     "type": "archenemy",
+     "count": 45
+    }
+   ]
+  },
+  {
+   "code": "dpa",
+   "name": "Duels of the Planeswalkers",
+   "released": "2010-06-04",
+   "icon": "https://svgs.scryfall.io/sets/dpa.svg?1794805200",
+   "type": "box",
+   "printings": 113,
+   "coreNames": 96,
+   "sets": [
+    {
+     "code": "DPA",
+     "name": "Duels of the Planeswalkers",
+     "type": "box",
+     "count": 113
+    }
+   ]
+  },
+  {
+   "code": "roe",
+   "name": "Rise of the Eldrazi",
+   "released": "2010-04-23",
+   "icon": "https://svgs.scryfall.io/sets/roe.svg?1794805200",
+   "type": "expansion",
+   "printings": 500,
+   "coreNames": 233,
+   "sets": [
+    {
+     "code": "ROE",
+     "name": "Rise of the Eldrazi",
+     "type": "expansion",
+     "count": 496
+    },
+    {
+     "code": "PROE",
+     "name": "Rise of the Eldrazi Promos",
+     "type": "promo",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "code": "dde",
+   "name": "Duel Decks: Phyrexia vs. the Coalition",
+   "released": "2010-03-19",
+   "icon": "https://svgs.scryfall.io/sets/dde.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 71,
+   "coreNames": 65,
+   "sets": [
+    {
+     "code": "DDE",
+     "name": "Duel Decks: Phyrexia vs. the Coalition",
+     "type": "duel_deck",
+     "count": 71
+    }
+   ]
+  },
+  {
+   "code": "wwk",
+   "name": "Worldwake",
+   "released": "2010-02-05",
+   "icon": "https://svgs.scryfall.io/sets/wwk.svg?1794805200",
+   "type": "expansion",
+   "printings": 296,
+   "coreNames": 145,
+   "sets": [
+    {
+     "code": "WWK",
+     "name": "Worldwake",
+     "type": "expansion",
+     "count": 290
+    },
+    {
+     "code": "PWWK",
+     "name": "Worldwake Promos",
+     "type": "promo",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "code": "h09",
+   "name": "Premium Deck Series: Slivers",
+   "released": "2009-11-20",
+   "icon": "https://svgs.scryfall.io/sets/h09.svg?1794805200",
+   "type": "premium_deck",
+   "printings": 41,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "H09",
+     "name": "Premium Deck Series: Slivers",
+     "type": "premium_deck",
+     "count": 41
+    }
+   ]
+  },
+  {
+   "code": "ddd",
+   "name": "Duel Decks: Garruk vs. Liliana",
+   "released": "2009-10-30",
+   "icon": "https://svgs.scryfall.io/sets/ddd.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 63,
+   "coreNames": 55,
+   "sets": [
+    {
+     "code": "DDD",
+     "name": "Duel Decks: Garruk vs. Liliana",
+     "type": "duel_deck",
+     "count": 63
+    }
+   ]
+  },
+  {
+   "code": "zen",
+   "name": "Zendikar",
+   "released": "2009-10-02",
+   "icon": "https://svgs.scryfall.io/sets/zen.svg?1794805200",
+   "type": "expansion",
+   "printings": 523,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "ZEN",
+     "name": "Zendikar",
+     "type": "expansion",
+     "count": 518
+    },
+    {
+     "code": "PZEN",
+     "name": "Zendikar Promos",
+     "type": "promo",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "code": "hop",
+   "name": "Planechase",
+   "released": "2009-09-04",
+   "icon": "https://svgs.scryfall.io/sets/hop.svg?1794805200",
+   "type": "planechase",
+   "printings": 210,
+   "coreNames": 146,
+   "sets": [
+    {
+     "code": "HOP",
+     "name": "Planechase",
+     "type": "planechase",
+     "count": 169
+    },
+    {
+     "code": "OHOP",
+     "name": "Planechase Planes",
+     "type": "planechase",
+     "count": 40
+    },
+    {
+     "code": "PHOP",
+     "name": "Planechase Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "v09",
+   "name": "From the Vault: Exiled",
+   "released": "2009-08-28",
+   "icon": "https://svgs.scryfall.io/sets/v09.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 15,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "V09",
+     "name": "From the Vault: Exiled",
+     "type": "from_the_vault",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "code": "m10",
+   "name": "Magic 2010",
+   "released": "2009-07-17",
+   "icon": "https://svgs.scryfall.io/sets/m10.svg?1794805200",
+   "type": "core",
+   "printings": 501,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "M10",
+     "name": "Magic 2010",
+     "type": "core",
+     "count": 498
+    },
+    {
+     "code": "PM10",
+     "name": "Magic 2010 Promos",
+     "type": "promo",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "arb",
+   "name": "Alara Reborn",
+   "released": "2009-04-30",
+   "icon": "https://svgs.scryfall.io/sets/arb.svg?1794805200",
+   "type": "expansion",
+   "printings": 293,
+   "coreNames": 145,
+   "sets": [
+    {
+     "code": "ARB",
+     "name": "Alara Reborn",
+     "type": "expansion",
+     "count": 290
+    },
+    {
+     "code": "PARB",
+     "name": "Alara Reborn Promos",
+     "type": "promo",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "ddc",
+   "name": "Duel Decks: Divine vs. Demonic",
+   "released": "2009-04-10",
+   "icon": "https://svgs.scryfall.io/sets/ddc.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 62,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "DDC",
+     "name": "Duel Decks: Divine vs. Demonic",
+     "type": "duel_deck",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "code": "promo00",
+   "name": "Promos 2000s",
+   "released": "2009-02-08",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "promo",
+   "printings": 552,
+   "coreNames": 34,
+   "sets": [
+    {
+     "code": "PURL",
+     "name": "URL/Convention Promos",
+     "type": "promo",
+     "count": 19
+    },
+    {
+     "code": "G09",
+     "name": "Judge Gift Cards 2009",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "F09",
+     "name": "Friday Night Magic 2009",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "P09",
+     "name": "Magic Player Rewards 2009",
+     "type": "promo",
+     "count": 13
+    },
+    {
+     "code": "PMPS09",
+     "name": "Magic Premiere Shop 2009",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PDTP",
+     "name": "Duels of the Planeswalkers 2009 Promos",
+     "type": "promo",
+     "count": 1
+    },
+    {
+     "code": "P15A",
+     "name": "15th Anniversary Cards",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "P08",
+     "name": "Magic Player Rewards 2008",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "F08",
+     "name": "Friday Night Magic 2008",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "G08",
+     "name": "Judge Gift Cards 2008",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "PMPS08",
+     "name": "Magic Premiere Shop 2008",
+     "type": "promo",
+     "count": 11
+    },
+    {
+     "code": "PGPX",
+     "name": "Grand Prix Promos",
+     "type": "promo",
+     "count": 20
+    },
+    {
+     "code": "PPRO",
+     "name": "Pro Tour Promos",
+     "type": "promo",
+     "count": 24
+    },
+    {
+     "code": "P07",
+     "name": "Magic Player Rewards 2007",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "G07",
+     "name": "Judge Gift Cards 2007",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "F07",
+     "name": "Friday Night Magic 2007",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "PMPS07",
+     "name": "Magic Premiere Shop 2007",
+     "type": "promo",
+     "count": 10
+    },
+    {
+     "code": "PCMP",
+     "name": "Champs and States",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "G06",
+     "name": "Judge Gift Cards 2006",
+     "type": "promo",
+     "count": 4
+    },
+    {
+     "code": "P06",
+     "name": "Magic Player Rewards 2006",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "F06",
+     "name": "Friday Night Magic 2006",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "DCI",
+     "name": "DCI Promos",
+     "type": "promo",
+     "count": 79
+    },
+    {
+     "code": "PJAS",
+     "name": "Junior APAC Series",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PAL06",
+     "name": "Arena League 2006",
+     "type": "promo",
+     "count": 9
+    },
+    {
+     "code": "PMPS06",
+     "name": "Magic Premiere Shop 2006",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "P2HG",
+     "name": "Two-Headed Giant Tournament",
+     "type": "promo",
+     "count": 1
+    },
+    {
+     "code": "PMPS",
+     "name": "Magic Premiere Shop 2005",
+     "type": "promo",
+     "count": 20
+    },
+    {
+     "code": "F05",
+     "name": "Friday Night Magic 2005",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "G05",
+     "name": "Judge Gift Cards 2005",
+     "type": "promo",
+     "count": 4
+    },
+    {
+     "code": "P05",
+     "name": "Magic Player Rewards 2005",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PJSE",
+     "name": "Junior Series Europe",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "PAL05",
+     "name": "Arena League 2005",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "G04",
+     "name": "Judge Gift Cards 2004",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "F04",
+     "name": "Friday Night Magic 2004",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "P04",
+     "name": "Magic Player Rewards 2004",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "PAL04",
+     "name": "Arena League 2004",
+     "type": "promo",
+     "count": 14
+    },
+    {
+     "code": "F03",
+     "name": "Friday Night Magic 2003",
+     "type": "promo",
+     "count": 13
+    },
+    {
+     "code": "P03",
+     "name": "Magic Player Rewards 2003",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "G03",
+     "name": "Judge Gift Cards 2003",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "PAL03",
+     "name": "Arena League 2003",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "PJJT",
+     "name": "Japan Junior Tournament",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "JP1",
+     "name": "Hobby Japan Promos",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "G02",
+     "name": "Judge Gift Cards 2002",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "PR2",
+     "name": "Magic Player Rewards 2002",
+     "type": "promo",
+     "count": 6
+    },
+    {
+     "code": "F02",
+     "name": "Friday Night Magic 2002",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "PAL02",
+     "name": "Arena League 2002",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "MPR",
+     "name": "Magic Player Rewards 2001",
+     "type": "promo",
+     "count": 8
+    },
+    {
+     "code": "F01",
+     "name": "Friday Night Magic 2001",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "G01",
+     "name": "Judge Gift Cards 2001",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "PAL01",
+     "name": "Arena League 2001",
+     "type": "promo",
+     "count": 12
+    },
+    {
+     "code": "PELP",
+     "name": "European Land Program",
+     "type": "promo",
+     "count": 15
+    },
+    {
+     "code": "G00",
+     "name": "Judge Gift Cards 2000",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "FNM",
+     "name": "Friday Night Magic 2000",
+     "type": "promo",
+     "count": 11
+    },
+    {
+     "code": "PAL00",
+     "name": "Arena League 2000",
+     "type": "promo",
+     "count": 11
+    }
+   ]
+  },
+  {
+   "code": "con",
+   "name": "Conflux",
+   "released": "2009-02-06",
+   "icon": "https://svgs.scryfall.io/sets/con.svg?1794805200",
+   "type": "expansion",
+   "printings": 292,
+   "coreNames": 145,
+   "sets": [
+    {
+     "code": "CON",
+     "name": "Conflux",
+     "type": "expansion",
+     "count": 290
+    },
+    {
+     "code": "PCON",
+     "name": "Conflux Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "dd2",
+   "name": "Duel Decks: Jace vs. Chandra",
+   "released": "2008-11-07",
+   "icon": "https://svgs.scryfall.io/sets/dd2.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 64,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "DD2",
+     "name": "Duel Decks: Jace vs. Chandra",
+     "type": "duel_deck",
+     "count": 64
+    }
+   ]
+  },
+  {
+   "code": "ala",
+   "name": "Shards of Alara",
+   "released": "2008-10-03",
+   "icon": "https://svgs.scryfall.io/sets/ala.svg?1794805200",
+   "type": "expansion",
+   "printings": 501,
+   "coreNames": 234,
+   "sets": [
+    {
+     "code": "ALA",
+     "name": "Shards of Alara",
+     "type": "expansion",
+     "count": 499
+    },
+    {
+     "code": "PALA",
+     "name": "Shards of Alara Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "drb",
+   "name": "From the Vault: Dragons",
+   "released": "2008-08-29",
+   "icon": "https://svgs.scryfall.io/sets/drb.svg?1794805200",
+   "type": "from_the_vault",
+   "printings": 15,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "DRB",
+     "name": "From the Vault: Dragons",
+     "type": "from_the_vault",
+     "count": 15
+    }
+   ]
+  },
+  {
+   "code": "eve",
+   "name": "Eventide",
+   "released": "2008-07-25",
+   "icon": "https://svgs.scryfall.io/sets/eve.svg?1794805200",
+   "type": "expansion",
+   "printings": 362,
+   "coreNames": 180,
+   "sets": [
+    {
+     "code": "EVE",
+     "name": "Eventide",
+     "type": "expansion",
+     "count": 360
+    },
+    {
+     "code": "PEVE",
+     "name": "Eventide Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "shm",
+   "name": "Shadowmoor",
+   "released": "2008-05-02",
+   "icon": "https://svgs.scryfall.io/sets/shm.svg?1794805200",
+   "type": "expansion",
+   "printings": 604,
+   "coreNames": 286,
+   "sets": [
+    {
+     "code": "SHM",
+     "name": "Shadowmoor",
+     "type": "expansion",
+     "count": 602
+    },
+    {
+     "code": "PSHM",
+     "name": "Shadowmoor Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "mor",
+   "name": "Morningtide",
+   "released": "2008-02-01",
+   "icon": "https://svgs.scryfall.io/sets/mor.svg?1794805200",
+   "type": "expansion",
+   "printings": 302,
+   "coreNames": 150,
+   "sets": [
+    {
+     "code": "MOR",
+     "name": "Morningtide",
+     "type": "expansion",
+     "count": 300
+    },
+    {
+     "code": "PMOR",
+     "name": "Morningtide Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "dd1",
+   "name": "Duel Decks: Elves vs. Goblins",
+   "released": "2007-11-16",
+   "icon": "https://svgs.scryfall.io/sets/dd1.svg?1794805200",
+   "type": "duel_deck",
+   "printings": 62,
+   "coreNames": 54,
+   "sets": [
+    {
+     "code": "DD1",
+     "name": "Duel Decks: Elves vs. Goblins",
+     "type": "duel_deck",
+     "count": 62
+    }
+   ]
+  },
+  {
+   "code": "lrw",
+   "name": "Lorwyn",
+   "released": "2007-10-12",
+   "icon": "https://svgs.scryfall.io/sets/lrw.svg?1794805200",
+   "type": "expansion",
+   "printings": 605,
+   "coreNames": 286,
+   "sets": [
+    {
+     "code": "LRW",
+     "name": "Lorwyn",
+     "type": "expansion",
+     "count": 602
+    },
+    {
+     "code": "PLRW",
+     "name": "Lorwyn Promos",
+     "type": "promo",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "10e",
+   "name": "Tenth Edition",
+   "released": "2007-07-13",
+   "icon": "https://svgs.scryfall.io/sets/10e.svg?1794805200",
+   "type": "core",
+   "printings": 771,
+   "coreNames": 368,
+   "sets": [
+    {
+     "code": "10E",
+     "name": "Tenth Edition",
+     "type": "core",
+     "count": 768
+    },
+    {
+     "code": "P10E",
+     "name": "Tenth Edition Promos",
+     "type": "promo",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "code": "fut",
+   "name": "Future Sight",
+   "released": "2007-05-04",
+   "icon": "https://svgs.scryfall.io/sets/fut.svg?1794805200",
+   "type": "expansion",
+   "printings": 362,
+   "coreNames": 180,
+   "sets": [
+    {
+     "code": "FUT",
+     "name": "Future Sight",
+     "type": "expansion",
+     "count": 360
+    },
+    {
+     "code": "PFUT",
+     "name": "Future Sight Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "plc",
+   "name": "Planar Chaos",
+   "released": "2007-02-02",
+   "icon": "https://svgs.scryfall.io/sets/plc.svg?1794805200",
+   "type": "expansion",
+   "printings": 332,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "PLC",
+     "name": "Planar Chaos",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "PPLC",
+     "name": "Planar Chaos Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "hho",
+   "name": "Happy Holidays",
+   "released": "2006-12-31",
+   "icon": "https://svgs.scryfall.io/sets/star.svg?1794805200",
+   "type": "funny",
+   "printings": 21,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "HHO",
+     "name": "Happy Holidays",
+     "type": "funny",
+     "count": 21
+    }
+   ]
+  },
+  {
+   "code": "tsp",
+   "name": "Time Spiral",
+   "released": "2006-10-06",
+   "icon": "https://svgs.scryfall.io/sets/tsp.svg?1794805200",
+   "type": "expansion",
+   "printings": 847,
+   "coreNames": 286,
+   "sets": [
+    {
+     "code": "TSP",
+     "name": "Time Spiral",
+     "type": "expansion",
+     "count": 602
+    },
+    {
+     "code": "PTSP",
+     "name": "Time Spiral Promos",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "TSB",
+     "name": "Time Spiral Timeshifted",
+     "type": "expansion",
+     "count": 242
+    }
+   ]
+  },
+  {
+   "code": "csp",
+   "name": "Coldsnap",
+   "released": "2006-07-21",
+   "icon": "https://svgs.scryfall.io/sets/csp.svg?1794805200",
+   "type": "expansion",
+   "printings": 374,
+   "coreNames": 155,
+   "sets": [
+    {
+     "code": "CSP",
+     "name": "Coldsnap",
+     "type": "expansion",
+     "count": 310
+    },
+    {
+     "code": "CST",
+     "name": "Coldsnap Theme Decks",
+     "type": "box",
+     "count": 62
+    },
+    {
+     "code": "PCSP",
+     "name": "Coldsnap Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "dis",
+   "name": "Dissension",
+   "released": "2006-05-05",
+   "icon": "https://svgs.scryfall.io/sets/dis.svg?1794805200",
+   "type": "expansion",
+   "printings": 362,
+   "coreNames": 180,
+   "sets": [
+    {
+     "code": "DIS",
+     "name": "Dissension",
+     "type": "expansion",
+     "count": 360
+    },
+    {
+     "code": "PDIS",
+     "name": "Dissension Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "gpt",
+   "name": "Guildpact",
+   "released": "2006-02-03",
+   "icon": "https://svgs.scryfall.io/sets/gpt.svg?1794805200",
+   "type": "expansion",
+   "printings": 332,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "GPT",
+     "name": "Guildpact",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "PGPT",
+     "name": "Guildpact Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "phuk",
+   "name": "Hachette UK",
+   "released": "2006-01-01",
+   "icon": "https://svgs.scryfall.io/sets/phuk.svg?1794805200",
+   "type": "box",
+   "printings": 60,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PHUK",
+     "name": "Hachette UK",
+     "type": "box",
+     "count": 60
+    }
+   ]
+  },
+  {
+   "code": "rav",
+   "name": "Ravnica: City of Guilds",
+   "released": "2005-10-07",
+   "icon": "https://svgs.scryfall.io/sets/rav.svg?1794805200",
+   "type": "expansion",
+   "printings": 614,
+   "coreNames": 291,
+   "sets": [
+    {
+     "code": "RAV",
+     "name": "Ravnica: City of Guilds",
+     "type": "expansion",
+     "count": 612
+    },
+    {
+     "code": "PRAV",
+     "name": "Ravnica: City of Guilds Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "psal",
+   "name": "Salvat 2005",
+   "released": "2005-08-22",
+   "icon": "https://svgs.scryfall.io/sets/phuk.svg?1794805200",
+   "type": "box",
+   "printings": 720,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PSAL",
+     "name": "Salvat 2005",
+     "type": "box",
+     "count": 720
+    }
+   ]
+  },
+  {
+   "code": "9ed",
+   "name": "Ninth Edition",
+   "released": "2005-07-29",
+   "icon": "https://svgs.scryfall.io/sets/9ed.svg?1794805200",
+   "type": "core",
+   "printings": 711,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "9ED",
+     "name": "Ninth Edition",
+     "type": "core",
+     "count": 709
+    },
+    {
+     "code": "P9ED",
+     "name": "Ninth Edition Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "sok",
+   "name": "Saviors of Kamigawa",
+   "released": "2005-06-03",
+   "icon": "https://svgs.scryfall.io/sets/sok.svg?1794805200",
+   "type": "expansion",
+   "printings": 332,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "SOK",
+     "name": "Saviors of Kamigawa",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "PSOK",
+     "name": "Saviors of Kamigawa Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "bok",
+   "name": "Betrayers of Kamigawa",
+   "released": "2005-02-04",
+   "icon": "https://svgs.scryfall.io/sets/bok.svg?1794805200",
+   "type": "expansion",
+   "printings": 332,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "BOK",
+     "name": "Betrayers of Kamigawa",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "PBOK",
+     "name": "Betrayers of Kamigawa Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "unh",
+   "name": "Unhinged",
+   "released": "2004-11-19",
+   "icon": "https://svgs.scryfall.io/sets/unh.svg?1794805200",
+   "type": "funny",
+   "printings": 282,
+   "coreNames": 140,
+   "sets": [
+    {
+     "code": "UNH",
+     "name": "Unhinged",
+     "type": "funny",
+     "count": 281
+    },
+    {
+     "code": "PUNH",
+     "name": "Unhinged Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "chk",
+   "name": "Champions of Kamigawa",
+   "released": "2004-10-01",
+   "icon": "https://svgs.scryfall.io/sets/chk.svg?1794805200",
+   "type": "expansion",
+   "printings": 615,
+   "coreNames": 290,
+   "sets": [
+    {
+     "code": "CHK",
+     "name": "Champions of Kamigawa",
+     "type": "expansion",
+     "count": 614
+    },
+    {
+     "code": "PCHK",
+     "name": "Champions of Kamigawa Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "5dn",
+   "name": "Fifth Dawn",
+   "released": "2004-06-04",
+   "icon": "https://svgs.scryfall.io/sets/5dn.svg?1794805200",
+   "type": "expansion",
+   "printings": 331,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "5DN",
+     "name": "Fifth Dawn",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "P5DN",
+     "name": "Fifth Dawn Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "dst",
+   "name": "Darksteel",
+   "released": "2004-02-06",
+   "icon": "https://svgs.scryfall.io/sets/dst.svg?1794805200",
+   "type": "expansion",
+   "printings": 331,
+   "coreNames": 165,
+   "sets": [
+    {
+     "code": "DST",
+     "name": "Darksteel",
+     "type": "expansion",
+     "count": 330
+    },
+    {
+     "code": "PDST",
+     "name": "Darksteel Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "mrd",
+   "name": "Mirrodin",
+   "released": "2003-10-02",
+   "icon": "https://svgs.scryfall.io/sets/mrd.svg?1794805200",
+   "type": "expansion",
+   "printings": 613,
+   "coreNames": 291,
+   "sets": [
+    {
+     "code": "MRD",
+     "name": "Mirrodin",
+     "type": "expansion",
+     "count": 612
+    },
+    {
+     "code": "PMRD",
+     "name": "Mirrodin Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "8ed",
+   "name": "Eighth Edition",
+   "released": "2003-07-28",
+   "icon": "https://svgs.scryfall.io/sets/8ed.svg?1794805200",
+   "type": "core",
+   "printings": 714,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "8ED",
+     "name": "Eighth Edition",
+     "type": "core",
+     "count": 713
+    },
+    {
+     "code": "P8ED",
+     "name": "Eighth Edition Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "scg",
+   "name": "Scourge",
+   "released": "2003-05-26",
+   "icon": "https://svgs.scryfall.io/sets/scg.svg?1794805200",
+   "type": "expansion",
+   "printings": 287,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "SCG",
+     "name": "Scourge",
+     "type": "expansion",
+     "count": 286
+    },
+    {
+     "code": "PSCG",
+     "name": "Scourge Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "lgn",
+   "name": "Legions",
+   "released": "2003-02-03",
+   "icon": "https://svgs.scryfall.io/sets/lgn.svg?1794805200",
+   "type": "expansion",
+   "printings": 291,
+   "coreNames": 145,
+   "sets": [
+    {
+     "code": "LGN",
+     "name": "Legions",
+     "type": "expansion",
+     "count": 290
+    },
+    {
+     "code": "PLGN",
+     "name": "Legions Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ons",
+   "name": "Onslaught",
+   "released": "2002-10-07",
+   "icon": "https://svgs.scryfall.io/sets/ons.svg?1794805200",
+   "type": "expansion",
+   "printings": 700,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "ONS",
+     "name": "Onslaught",
+     "type": "expansion",
+     "count": 699
+    },
+    {
+     "code": "PONS",
+     "name": "Onslaught Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "jud",
+   "name": "Judgment",
+   "released": "2002-05-27",
+   "icon": "https://svgs.scryfall.io/sets/jud.svg?1794805200",
+   "type": "expansion",
+   "printings": 287,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "JUD",
+     "name": "Judgment",
+     "type": "expansion",
+     "count": 286
+    },
+    {
+     "code": "PJUD",
+     "name": "Judgment Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "tor",
+   "name": "Torment",
+   "released": "2002-02-04",
+   "icon": "https://svgs.scryfall.io/sets/tor.svg?1794805200",
+   "type": "expansion",
+   "printings": 287,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "TOR",
+     "name": "Torment",
+     "type": "expansion",
+     "count": 286
+    },
+    {
+     "code": "PTOR",
+     "name": "Torment Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "dkm",
+   "name": "Deckmasters",
+   "released": "2001-12-01",
+   "icon": "https://svgs.scryfall.io/sets/dkm.svg?1794805200",
+   "type": "box",
+   "printings": 58,
+   "coreNames": 36,
+   "sets": [
+    {
+     "code": "DKM",
+     "name": "Deckmasters",
+     "type": "box",
+     "count": 58
+    }
+   ]
+  },
+  {
+   "code": "ody",
+   "name": "Odyssey",
+   "released": "2001-10-01",
+   "icon": "https://svgs.scryfall.io/sets/ody.svg?1794805200",
+   "type": "expansion",
+   "printings": 701,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "ODY",
+     "name": "Odyssey",
+     "type": "expansion",
+     "count": 700
+    },
+    {
+     "code": "PODY",
+     "name": "Odyssey Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "apc",
+   "name": "Apocalypse",
+   "released": "2001-06-04",
+   "icon": "https://svgs.scryfall.io/sets/apc.svg?1794805200",
+   "type": "expansion",
+   "printings": 287,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "APC",
+     "name": "Apocalypse",
+     "type": "expansion",
+     "count": 286
+    },
+    {
+     "code": "PAPC",
+     "name": "Apocalypse Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "7ed",
+   "name": "Seventh Edition",
+   "released": "2001-04-11",
+   "icon": "https://svgs.scryfall.io/sets/7ed.svg?1794805200",
+   "type": "core",
+   "printings": 708,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "7ED",
+     "name": "Seventh Edition",
+     "type": "core",
+     "count": 708
+    }
+   ]
+  },
+  {
+   "code": "pls",
+   "name": "Planeshift",
+   "released": "2001-02-05",
+   "icon": "https://svgs.scryfall.io/sets/pls.svg?1794805200",
+   "type": "expansion",
+   "printings": 290,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "PLS",
+     "name": "Planeshift",
+     "type": "expansion",
+     "count": 289
+    },
+    {
+     "code": "PPLS",
+     "name": "Planeshift Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "inv",
+   "name": "Invasion",
+   "released": "2000-10-02",
+   "icon": "https://svgs.scryfall.io/sets/inv.svg?1794805200",
+   "type": "expansion",
+   "printings": 707,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "INV",
+     "name": "Invasion",
+     "type": "expansion",
+     "count": 706
+    },
+    {
+     "code": "PINV",
+     "name": "Invasion Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "btd",
+   "name": "Beatdown Box Set",
+   "released": "2000-10-01",
+   "icon": "https://svgs.scryfall.io/sets/btd.svg?1794805200",
+   "type": "box",
+   "printings": 90,
+   "coreNames": 80,
+   "sets": [
+    {
+     "code": "BTD",
+     "name": "Beatdown Box Set",
+     "type": "box",
+     "count": 90
+    }
+   ]
+  },
+  {
+   "code": "pcy",
+   "name": "Prophecy",
+   "released": "2000-06-05",
+   "icon": "https://svgs.scryfall.io/sets/pcy.svg?1794805200",
+   "type": "expansion",
+   "printings": 289,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "PCY",
+     "name": "Prophecy",
+     "type": "expansion",
+     "count": 288
+    },
+    {
+     "code": "PPCY",
+     "name": "Prophecy Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "s00",
+   "name": "Starter 2000",
+   "released": "2000-04-01",
+   "icon": "https://svgs.scryfall.io/sets/s00.svg?1794805200",
+   "type": "starter",
+   "printings": 20,
+   "coreNames": 19,
+   "sets": [
+    {
+     "code": "S00",
+     "name": "Starter 2000",
+     "type": "starter",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "code": "nem",
+   "name": "Nemesis",
+   "released": "2000-02-14",
+   "icon": "https://svgs.scryfall.io/sets/nem.svg?1794805200",
+   "type": "expansion",
+   "printings": 287,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "NEM",
+     "name": "Nemesis",
+     "type": "expansion",
+     "count": 286
+    },
+    {
+     "code": "PNEM",
+     "name": "Nemesis Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "promo90",
+   "name": "Promos 1990s",
+   "released": "1999-12-01",
+   "icon": "https://svgs.scryfall.io/sets/dci.svg?1794805200",
+   "type": "promo",
+   "printings": 189,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "PSUS",
+     "name": "Junior Super Series",
+     "type": "promo",
+     "count": 18
+    },
+    {
+     "code": "PWOS",
+     "name": "Wizards of the Coast Online Store",
+     "type": "promo",
+     "count": 1
+    },
+    {
+     "code": "PWOR",
+     "name": "World Championship Promos",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "PGRU",
+     "name": "Guru",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "G99",
+     "name": "Judge Gift Cards 1999",
+     "type": "promo",
+     "count": 1
+    },
+    {
+     "code": "PAL99",
+     "name": "Arena League 1999",
+     "type": "promo",
+     "count": 9
+    },
+    {
+     "code": "PALP",
+     "name": "Asia Pacific Land Program",
+     "type": "promo",
+     "count": 15
+    },
+    {
+     "code": "JGP",
+     "name": "Judge Gift Cards 1998",
+     "type": "promo",
+     "count": 3
+    },
+    {
+     "code": "PRED",
+     "name": "Redemption Program",
+     "type": "promo",
+     "count": 1
+    },
+    {
+     "code": "PARL",
+     "name": "Arena League 1996",
+     "type": "promo",
+     "count": 7
+    },
+    {
+     "code": "PLGM",
+     "name": "DCI Legend Membership",
+     "type": "promo",
+     "count": 2
+    },
+    {
+     "code": "PMEI",
+     "name": "Media and Collaboration Promos",
+     "type": "promo",
+     "count": 119
+    },
+    {
+     "code": "PHPR",
+     "name": "HarperPrism Book Promos",
+     "type": "promo",
+     "count": 5
+    },
+    {
+     "code": "PDRC",
+     "name": "Dragon Con",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "brb",
+   "name": "Battle Royale Box Set",
+   "released": "1999-11-12",
+   "icon": "https://svgs.scryfall.io/sets/brb.svg?1794805200",
+   "type": "box",
+   "printings": 136,
+   "coreNames": 105,
+   "sets": [
+    {
+     "code": "BRB",
+     "name": "Battle Royale Box Set",
+     "type": "box",
+     "count": 136
+    }
+   ]
+  },
+  {
+   "code": "mmq",
+   "name": "Mercadian Masques",
+   "released": "1999-10-04",
+   "icon": "https://svgs.scryfall.io/sets/mmq.svg?1794805200",
+   "type": "expansion",
+   "printings": 701,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "MMQ",
+     "name": "Mercadian Masques",
+     "type": "expansion",
+     "count": 700
+    },
+    {
+     "code": "PMMQ",
+     "name": "Mercadian Masques Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "s99",
+   "name": "Starter 1999",
+   "released": "1999-07-01",
+   "icon": "https://svgs.scryfall.io/sets/s99.svg?1794805200",
+   "type": "starter",
+   "printings": 173,
+   "coreNames": 158,
+   "sets": [
+    {
+     "code": "S99",
+     "name": "Starter 1999",
+     "type": "starter",
+     "count": 173
+    }
+   ]
+  },
+  {
+   "code": "uds",
+   "name": "Urza's Destiny",
+   "released": "1999-06-07",
+   "icon": "https://svgs.scryfall.io/sets/uds.svg?1794805200",
+   "type": "expansion",
+   "printings": 287,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "UDS",
+     "name": "Urza's Destiny",
+     "type": "expansion",
+     "count": 286
+    },
+    {
+     "code": "PUDS",
+     "name": "Urza's Destiny Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ptk",
+   "name": "Portal Three Kingdoms",
+   "released": "1999-05-01",
+   "icon": "https://svgs.scryfall.io/sets/ptk.svg?1794805200",
+   "type": "starter",
+   "printings": 182,
+   "coreNames": 170,
+   "sets": [
+    {
+     "code": "PTK",
+     "name": "Portal Three Kingdoms",
+     "type": "starter",
+     "count": 180
+    },
+    {
+     "code": "PPTK",
+     "name": "Portal Three Kingdoms Promos",
+     "type": "promo",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "code": "6ed",
+   "name": "Classic Sixth Edition",
+   "released": "1999-04-21",
+   "icon": "https://svgs.scryfall.io/sets/6ed.svg?1794805200",
+   "type": "core",
+   "printings": 351,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "6ED",
+     "name": "Classic Sixth Edition",
+     "type": "core",
+     "count": 351
+    }
+   ]
+  },
+  {
+   "code": "ulg",
+   "name": "Urza's Legacy",
+   "released": "1999-02-15",
+   "icon": "https://svgs.scryfall.io/sets/ulg.svg?1794805200",
+   "type": "expansion",
+   "printings": 287,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "ULG",
+     "name": "Urza's Legacy",
+     "type": "expansion",
+     "count": 286
+    },
+    {
+     "code": "PULG",
+     "name": "Urza's Legacy Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ath",
+   "name": "Anthologies",
+   "released": "1998-11-01",
+   "icon": "https://svgs.scryfall.io/sets/ath.svg?1794805200",
+   "type": "box",
+   "printings": 85,
+   "coreNames": 81,
+   "sets": [
+    {
+     "code": "ATH",
+     "name": "Anthologies",
+     "type": "box",
+     "count": 85
+    }
+   ]
+  },
+  {
+   "code": "usg",
+   "name": "Urza's Saga",
+   "released": "1998-10-12",
+   "icon": "https://svgs.scryfall.io/sets/usg.svg?1794805200",
+   "type": "expansion",
+   "printings": 358,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "USG",
+     "name": "Urza's Saga",
+     "type": "expansion",
+     "count": 357
+    },
+    {
+     "code": "PUSG",
+     "name": "Urza's Saga Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "ugl",
+   "name": "Unglued",
+   "released": "1998-08-11",
+   "icon": "https://svgs.scryfall.io/sets/ugl.svg?1794805200",
+   "type": "funny",
+   "printings": 88,
+   "coreNames": 87,
+   "sets": [
+    {
+     "code": "UGL",
+     "name": "Unglued",
+     "type": "funny",
+     "count": 88
+    }
+   ]
+  },
+  {
+   "code": "p02",
+   "name": "Portal Second Age",
+   "released": "1998-06-24",
+   "icon": "https://svgs.scryfall.io/sets/p02.svg?1794805200",
+   "type": "starter",
+   "printings": 165,
+   "coreNames": 155,
+   "sets": [
+    {
+     "code": "P02",
+     "name": "Portal Second Age",
+     "type": "starter",
+     "count": 165
+    }
+   ]
+  },
+  {
+   "code": "exo",
+   "name": "Exodus",
+   "released": "1998-06-15",
+   "icon": "https://svgs.scryfall.io/sets/exo.svg?1794805200",
+   "type": "expansion",
+   "printings": 144,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "EXO",
+     "name": "Exodus",
+     "type": "expansion",
+     "count": 143
+    },
+    {
+     "code": "PEXO",
+     "name": "Exodus Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "sth",
+   "name": "Stronghold",
+   "released": "1998-03-02",
+   "icon": "https://svgs.scryfall.io/sets/sth.svg?1794805200",
+   "type": "expansion",
+   "printings": 144,
+   "coreNames": 143,
+   "sets": [
+    {
+     "code": "STH",
+     "name": "Stronghold",
+     "type": "expansion",
+     "count": 143
+    },
+    {
+     "code": "PSTH",
+     "name": "Stronghold Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "tmp",
+   "name": "Tempest",
+   "released": "1997-10-14",
+   "icon": "https://svgs.scryfall.io/sets/tmp.svg?1794805200",
+   "type": "expansion",
+   "printings": 351,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "TMP",
+     "name": "Tempest",
+     "type": "expansion",
+     "count": 350
+    },
+    {
+     "code": "PTMP",
+     "name": "Tempest Promos",
+     "type": "promo",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "code": "wth",
+   "name": "Weatherlight",
+   "released": "1997-06-09",
+   "icon": "https://svgs.scryfall.io/sets/wth.svg?1794805200",
+   "type": "expansion",
+   "printings": 167,
+   "coreNames": 167,
+   "sets": [
+    {
+     "code": "WTH",
+     "name": "Weatherlight",
+     "type": "expansion",
+     "count": 167
+    }
+   ]
+  },
+  {
+   "code": "por",
+   "name": "Portal",
+   "released": "1997-05-01",
+   "icon": "https://svgs.scryfall.io/sets/por.svg?1794805200",
+   "type": "starter",
+   "printings": 244,
+   "coreNames": 200,
+   "sets": [
+    {
+     "code": "POR",
+     "name": "Portal",
+     "type": "starter",
+     "count": 244
+    }
+   ]
+  },
+  {
+   "code": "5ed",
+   "name": "Fifth Edition",
+   "released": "1997-03-24",
+   "icon": "https://svgs.scryfall.io/sets/5ed.svg?1794805200",
+   "type": "core",
+   "printings": 455,
+   "coreNames": 434,
+   "sets": [
+    {
+     "code": "5ED",
+     "name": "Fifth Edition",
+     "type": "core",
+     "count": 455
+    }
+   ]
+  },
+  {
+   "code": "vis",
+   "name": "Visions",
+   "released": "1997-02-03",
+   "icon": "https://svgs.scryfall.io/sets/vis.svg?1794805200",
+   "type": "expansion",
+   "printings": 177,
+   "coreNames": 167,
+   "sets": [
+    {
+     "code": "VIS",
+     "name": "Visions",
+     "type": "expansion",
+     "count": 167
+    },
+    {
+     "code": "MGB",
+     "name": "Multiverse Gift Box",
+     "type": "box",
+     "count": 10
+    }
+   ]
+  },
+  {
+   "code": "itp",
+   "name": "Introductory Two-Player Set",
+   "released": "1996-12-31",
+   "icon": "https://svgs.scryfall.io/sets/x2ps.svg?1794805200",
+   "type": "starter",
+   "printings": 67,
+   "coreNames": 57,
+   "sets": [
+    {
+     "code": "ITP",
+     "name": "Introductory Two-Player Set",
+     "type": "starter",
+     "count": 67
+    }
+   ]
+  },
+  {
+   "code": "mir",
+   "name": "Mirage",
+   "released": "1996-10-08",
+   "icon": "https://svgs.scryfall.io/sets/mir.svg?1794805200",
+   "type": "expansion",
+   "printings": 351,
+   "coreNames": 335,
+   "sets": [
+    {
+     "code": "MIR",
+     "name": "Mirage",
+     "type": "expansion",
+     "count": 351
+    }
+   ]
+  },
+  {
+   "code": "rqs",
+   "name": "Rivals Quick Start Set",
+   "released": "1996-07-01",
+   "icon": "https://svgs.scryfall.io/sets/default.svg?1794805200",
+   "type": "box",
+   "printings": 65,
+   "coreNames": 56,
+   "sets": [
+    {
+     "code": "RQS",
+     "name": "Rivals Quick Start Set",
+     "type": "box",
+     "count": 65
+    }
+   ]
+  },
+  {
+   "code": "all",
+   "name": "Alliances",
+   "released": "1996-06-10",
+   "icon": "https://svgs.scryfall.io/sets/all.svg?1794805200",
+   "type": "expansion",
+   "printings": 199,
+   "coreNames": 144,
+   "sets": [
+    {
+     "code": "ALL",
+     "name": "Alliances",
+     "type": "expansion",
+     "count": 199
+    }
+   ]
+  },
+  {
+   "code": "hml",
+   "name": "Homelands",
+   "released": "1995-10-01",
+   "icon": "https://svgs.scryfall.io/sets/hml.svg?1794805200",
+   "type": "expansion",
+   "printings": 140,
+   "coreNames": 115,
+   "sets": [
+    {
+     "code": "HML",
+     "name": "Homelands",
+     "type": "expansion",
+     "count": 140
+    }
+   ]
+  },
+  {
+   "code": "ren",
+   "name": "Renaissance",
+   "released": "1995-08-01",
+   "icon": "https://svgs.scryfall.io/sets/ren.svg?1794805200",
+   "type": "masters",
+   "printings": 122,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "REN",
+     "name": "Renaissance",
+     "type": "masters",
+     "count": 122
+    }
+   ]
+  },
+  {
+   "code": "rin",
+   "name": "Rinascimento",
+   "released": "1995-08-01",
+   "icon": "https://svgs.scryfall.io/sets/rin.svg?1794805200",
+   "type": "masters",
+   "printings": 69,
+   "coreNames": 0,
+   "sets": [
+    {
+     "code": "RIN",
+     "name": "Rinascimento",
+     "type": "masters",
+     "count": 69
+    }
+   ]
+  },
+  {
+   "code": "chr",
+   "name": "Chronicles",
+   "released": "1995-07-01",
+   "icon": "https://svgs.scryfall.io/sets/chr.svg?1794805200",
+   "type": "masters",
+   "printings": 250,
+   "coreNames": 116,
+   "sets": [
+    {
+     "code": "CHR",
+     "name": "Chronicles",
+     "type": "masters",
+     "count": 125
+    },
+    {
+     "code": "BCHR",
+     "name": "Chronicles Foreign Black Border",
+     "type": "masters",
+     "count": 125
+    }
+   ]
+  },
+  {
+   "code": "ice",
+   "name": "Ice Age",
+   "released": "1995-06-03",
+   "icon": "https://svgs.scryfall.io/sets/ice.svg?1794805200",
+   "type": "expansion",
+   "printings": 383,
+   "coreNames": 373,
+   "sets": [
+    {
+     "code": "ICE",
+     "name": "Ice Age",
+     "type": "expansion",
+     "count": 383
+    }
+   ]
+  },
+  {
+   "code": "4ed",
+   "name": "Fourth Edition",
+   "released": "1995-04-01",
+   "icon": "https://svgs.scryfall.io/sets/4ed.svg?1794805200",
+   "type": "core",
+   "printings": 756,
+   "coreNames": 368,
+   "sets": [
+    {
+     "code": "4ED",
+     "name": "Fourth Edition",
+     "type": "core",
+     "count": 378
+    },
+    {
+     "code": "4BB",
+     "name": "Fourth Edition Foreign Black Border",
+     "type": "core",
+     "count": 378
+    }
+   ]
+  },
+  {
+   "code": "fem",
+   "name": "Fallen Empires",
+   "released": "1994-11-01",
+   "icon": "https://svgs.scryfall.io/sets/fem.svg?1794805200",
+   "type": "expansion",
+   "printings": 187,
+   "coreNames": 102,
+   "sets": [
+    {
+     "code": "FEM",
+     "name": "Fallen Empires",
+     "type": "expansion",
+     "count": 187
+    }
+   ]
+  },
+  {
+   "code": "drk",
+   "name": "The Dark",
+   "released": "1994-08-01",
+   "icon": "https://svgs.scryfall.io/sets/drk.svg?1794805200",
+   "type": "expansion",
+   "printings": 119,
+   "coreNames": 119,
+   "sets": [
+    {
+     "code": "DRK",
+     "name": "The Dark",
+     "type": "expansion",
+     "count": 119
+    }
+   ]
+  },
+  {
+   "code": "sum",
+   "name": "Summer Magic / Edgar",
+   "released": "1994-06-21",
+   "icon": "https://svgs.scryfall.io/sets/psum.svg?1794805200",
+   "type": "core",
+   "printings": 306,
+   "coreNames": 296,
+   "sets": [
+    {
+     "code": "SUM",
+     "name": "Summer Magic / Edgar",
+     "type": "core",
+     "count": 306
+    }
+   ]
+  },
+  {
+   "code": "leg",
+   "name": "Legends",
+   "released": "1994-06-01",
+   "icon": "https://svgs.scryfall.io/sets/leg.svg?1794805200",
+   "type": "expansion",
+   "printings": 310,
+   "coreNames": 310,
+   "sets": [
+    {
+     "code": "LEG",
+     "name": "Legends",
+     "type": "expansion",
+     "count": 310
+    }
+   ]
+  },
+  {
+   "code": "3ed",
+   "name": "Revised Edition",
+   "released": "1994-04-11",
+   "icon": "https://svgs.scryfall.io/sets/3ed.svg?1794805200",
+   "type": "core",
+   "printings": 613,
+   "coreNames": 296,
+   "sets": [
+    {
+     "code": "3ED",
+     "name": "Revised Edition",
+     "type": "core",
+     "count": 306
+    },
+    {
+     "code": "FBB",
+     "name": "Foreign Black Border",
+     "type": "core",
+     "count": 307
+    }
+   ]
+  },
+  {
+   "code": "atq",
+   "name": "Antiquities",
+   "released": "1994-03-04",
+   "icon": "https://svgs.scryfall.io/sets/atq.svg?1794805200",
+   "type": "expansion",
+   "printings": 100,
+   "coreNames": 80,
+   "sets": [
+    {
+     "code": "ATQ",
+     "name": "Antiquities",
+     "type": "expansion",
+     "count": 100
+    }
+   ]
+  },
+  {
+   "code": "arn",
+   "name": "Arabian Nights",
+   "released": "1993-12-17",
+   "icon": "https://svgs.scryfall.io/sets/arn.svg?1794805200",
+   "type": "expansion",
+   "printings": 78,
+   "coreNames": 78,
+   "sets": [
+    {
+     "code": "ARN",
+     "name": "Arabian Nights",
+     "type": "expansion",
+     "count": 78
+    }
+   ]
+  },
+  {
+   "code": "2ed",
+   "name": "Unlimited Edition",
+   "released": "1993-12-01",
+   "icon": "https://svgs.scryfall.io/sets/2ed.svg?1794805200",
+   "type": "core",
+   "printings": 302,
+   "coreNames": 292,
+   "sets": [
+    {
+     "code": "2ED",
+     "name": "Unlimited Edition",
+     "type": "core",
+     "count": 302
+    }
+   ]
+  },
+  {
+   "code": "leb",
+   "name": "Limited Edition Beta",
+   "released": "1993-10-04",
+   "icon": "https://svgs.scryfall.io/sets/leb.svg?1794805200",
+   "type": "core",
+   "printings": 302,
+   "coreNames": 292,
+   "sets": [
+    {
+     "code": "LEB",
+     "name": "Limited Edition Beta",
+     "type": "core",
+     "count": 302
+    }
+   ]
+  },
+  {
+   "code": "lea",
+   "name": "Limited Edition Alpha",
+   "released": "1993-08-05",
+   "icon": "https://svgs.scryfall.io/sets/lea.svg?1794805200",
+   "type": "core",
+   "printings": 295,
+   "coreNames": 290,
+   "sets": [
+    {
+     "code": "LEA",
+     "name": "Limited Edition Alpha",
+     "type": "core",
+     "count": 295
+    }
+   ]
+  }
+ ],
+ "generated": "2026-11-27T19:27:08.709Z",
+ "sets": 658,
+ "mirrored": "2026-11-27T19:37:44.257Z"
+}

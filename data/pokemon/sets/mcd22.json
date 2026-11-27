@@ -1,0 +1,17 @@
+{"fields":["display","name","set","cn","printed","rarity","variant","varCode","core","tcg","ath","athDate","prev","cm","tcgUrl","img","cardId","cnSort","note","types","dex"],"rows":[
+["Ledyba | MCD22 1/15 | Holo","Ledyba","MCD22","1","1/15","","Holo","holofoil",1,null,null,"",null,0.09,"","https://images.pokemontcg.io/mcd22/1.png","mcd22-1",1,"no TCGplayer listing","Grass",165],
+["Rowlet | MCD22 2/15 | Holo","Rowlet","MCD22","2","2/15","","Holo","holofoil",1,null,null,"",null,0.41,"","https://images.pokemontcg.io/mcd22/2.png","mcd22-2",2,"no TCGplayer listing","Grass",722],
+["Gossifleur | MCD22 3/15 | Holo","Gossifleur","MCD22","3","3/15","","Holo","holofoil",1,null,null,"",null,0.39,"","https://images.pokemontcg.io/mcd22/3.png","mcd22-3",3,"no TCGplayer listing","Grass",829],
+["Growlithe | MCD22 4/15 | Holo","Growlithe","MCD22","4","4/15","","Holo","holofoil",1,null,null,"",null,0.57,"","https://images.pokemontcg.io/mcd22/4.png","mcd22-4",4,"no TCGplayer listing","Fire",58],
+["Victini | MCD22 5/15 | Holo","Victini","MCD22","5","5/15","","Holo","holofoil",1,null,null,"",null,0.4,"","https://images.pokemontcg.io/mcd22/5.png","mcd22-5",5,"no TCGplayer listing","Fire",494],
+["Lapras | MCD22 6/15 | Holo","Lapras","MCD22","6","6/15","","Holo","holofoil",1,null,null,"",null,0.13,"","https://images.pokemontcg.io/mcd22/6.png","mcd22-6",6,"no TCGplayer listing","Water",131],
+["Pikachu | MCD22 7/15 | Holo","Pikachu","MCD22","7","7/15","","Holo","holofoil",1,null,null,"",null,2.47,"","https://images.pokemontcg.io/mcd22/7.png","mcd22-7",7,"no TCGplayer listing","Lightning",25],
+["Chinchou | MCD22 8/15 | Holo","Chinchou","MCD22","8","8/15","","Holo","holofoil",1,null,null,"",null,0.1,"","https://images.pokemontcg.io/mcd22/8.png","mcd22-8",8,"no TCGplayer listing","Lightning",170],
+["Flaaffy | MCD22 9/15 | Holo","Flaaffy","MCD22","9","9/15","","Holo","holofoil",1,null,null,"",null,0.1,"","https://images.pokemontcg.io/mcd22/9.png","mcd22-9",9,"no TCGplayer listing","Lightning",180],
+["Tynamo | MCD22 10/15 | Holo","Tynamo","MCD22","10","10/15","","Holo","holofoil",1,null,null,"",null,0.13,"","https://images.pokemontcg.io/mcd22/10.png","mcd22-10",10,"no TCGplayer listing","Lightning",602],
+["Cutiefly | MCD22 11/15 | Holo","Cutiefly","MCD22","11","11/15","","Holo","holofoil",1,null,null,"",null,0.1,"","https://images.pokemontcg.io/mcd22/11.png","mcd22-11",11,"no TCGplayer listing","Psychic",742],
+["Bewear | MCD22 12/15 | Holo","Bewear","MCD22","12","12/15","","Holo","holofoil",1,null,null,"",null,0.09,"","https://images.pokemontcg.io/mcd22/12.png","mcd22-12",12,"no TCGplayer listing","Fighting",760],
+["Pangoro | MCD22 13/15 | Holo","Pangoro","MCD22","13","13/15","","Holo","holofoil",1,null,null,"",null,0.1,"","https://images.pokemontcg.io/mcd22/13.png","mcd22-13",13,"no TCGplayer listing","Darkness",675],
+["Drampa | MCD22 14/15 | Holo","Drampa","MCD22","14","14/15","","Holo","holofoil",1,null,null,"",null,0.15,"","https://images.pokemontcg.io/mcd22/14.png","mcd22-14",14,"no TCGplayer listing","Dragon",780],
+["Smeargle | MCD22 15/15 | Holo","Smeargle","MCD22","15","15/15","","Holo","holofoil",1,null,null,"",null,0.39,"","https://images.pokemontcg.io/mcd22/15.png","mcd22-15",15,"no TCGplayer listing","Colorless",235]
+]}

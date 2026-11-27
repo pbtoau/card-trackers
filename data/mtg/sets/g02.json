@@ -1,0 +1,4 @@
+{"fields":["display","name","family","set","cn","rarity","treatment","finish","core","tcg","ath","athDate","prev","ck","ckbuy","cm","manapool","tcgUrl","type","colors","scryfallId","finRaw","cnSort"],"rows":[
+["Hammer of Bogardan | G02 1 | Judge Gift | Foil","Hammer of Bogardan","promo00","G02","1","Rare","Judge Gift","Foil",0,23.06,23.06,"2026-11-22",22.24,null,null,18.04,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F38249%3Fpage%3D1","Sorcery","R","40afb383-0453-4e27-82a7-5712ef5b39c3","foil",1],
+["Tradewind Rider | G02 2 | Judge Gift | Foil","Tradewind Rider","promo00","G02","2","Rare","Judge Gift","Foil",0,69.99,69.99,"2026-11-22",69.99,null,null,29.34,null,"https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F38277%3Fpage%3D1","Creature — Spirit","U","417d6751-6c77-4886-9d6a-5e5c9773825c","foil",2]
+]}
