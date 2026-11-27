@@ -7,4 +7,3 @@ Installable web apps for two Google Sheets collections. The sheets stay the sour
 - `tools/mirror.js`: pulls the catalogs from the Apps Script JSON APIs.
 
 The sheets' own web apps keep working as before.
-# card-trackers
