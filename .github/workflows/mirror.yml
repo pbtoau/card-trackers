@@ -1,0 +1,26 @@
+name: Mirror card data
+on:
+  schedule:
+    - cron: '30 12 * * 0'   # Sundays 12:30 UTC (4:30 AM Pacific), after the sheets' weekly price refresh
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: mirror
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node tools/make-icons.js
+      - run: node tools/mirror.js
+      - name: Commit changes
+        run: |
+          git config user.name "card-trackers mirror"
+          git config user.email "actions@users.noreply.github.com"
+          git add data pokemon mtg
+          git diff --cached --quiet && echo "no changes" && exit 0
+          git commit -m "Mirror card data $(date -u +%Y-%m-%d)"
+          git push
