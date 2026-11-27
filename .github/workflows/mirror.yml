@@ -23,4 +23,5 @@ jobs:
           git add data pokemon mtg
           git diff --cached --quiet && echo "no changes" && exit 0
           git commit -m "Mirror card data $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
           git push
