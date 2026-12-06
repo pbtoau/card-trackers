@@ -13,7 +13,7 @@
      "logo": "https://images.scrydex.com/pokemon/me6-logo/logo",
      "printedTotal": 103,
      "total": 141,
-     "variants": 227,
+     "variants": 228,
      "core": 103
     },
     {
@@ -61,8 +61,8 @@
      "logo": "https://images.scrydex.com/pokemon/me4-logo/logo",
      "printedTotal": 86,
      "total": 122,
-     "variants": 203,
-     "core": 91
+     "variants": 198,
+     "core": 86
     },
     {
      "id": "me3",
@@ -283,8 +283,8 @@
      "logo": "https://images.pokemontcg.io/sv3/logo.png",
      "printedTotal": 197,
      "total": 230,
-     "variants": 409,
-     "core": 200
+     "variants": 406,
+     "core": 197
     },
     {
      "id": "sv2",
@@ -775,7 +775,7 @@
      "logo": "https://images.pokemontcg.io/sm6/logo.png",
      "printedTotal": 131,
      "total": 150,
-     "variants": 259,
+     "variants": 256,
      "core": 131
     },
     {
@@ -901,7 +901,7 @@
      "logo": "https://images.pokemontcg.io/xy10/logo.png",
      "printedTotal": 124,
      "total": 129,
-     "variants": 226,
+     "variants": 225,
      "core": 124
     },
     {
@@ -913,7 +913,7 @@
      "logo": "https://images.pokemontcg.io/g1/logo.png",
      "printedTotal": 83,
      "total": 117,
-     "variants": 213,
+     "variants": 183,
      "core": 83
     },
     {
@@ -961,7 +961,7 @@
      "logo": "https://images.pokemontcg.io/xy6/logo.png",
      "printedTotal": 108,
      "total": 112,
-     "variants": 198,
+     "variants": 199,
      "core": 108
     },
     {
@@ -1075,7 +1075,7 @@
      "logo": "https://images.pokemontcg.io/bw11/logo.png",
      "printedTotal": 113,
      "total": 140,
-     "variants": 261,
+     "variants": 252,
      "core": 113
     },
     {
@@ -1099,7 +1099,7 @@
      "logo": "https://images.pokemontcg.io/bw9/logo.png",
      "printedTotal": 116,
      "total": 122,
-     "variants": 220,
+     "variants": 222,
      "core": 116
     },
     {
@@ -1237,8 +1237,8 @@
      "logo": "https://images.pokemontcg.io/col1/logo.png",
      "printedTotal": 95,
      "total": 106,
-     "variants": 212,
-     "core": 95
+     "variants": 200,
+     "core": 102
     },
     {
      "id": "hgss4",
@@ -1543,8 +1543,8 @@
      "logo": "https://images.pokemontcg.io/pop3/logo.png",
      "printedTotal": 17,
      "total": 17,
-     "variants": 23,
-     "core": 23
+     "variants": 22,
+     "core": 22
     },
     {
      "id": "pop2",
@@ -1585,8 +1585,8 @@
      "logo": "https://images.pokemontcg.io/np/logo.png",
      "printedTotal": 40,
      "total": 40,
-     "variants": 42,
-     "core": 39
+     "variants": 41,
+     "core": 38
     }
    ]
   },
@@ -1639,7 +1639,7 @@
      "logo": "https://images.pokemontcg.io/ex13/logo.png",
      "printedTotal": 110,
      "total": 111,
-     "variants": 195,
+     "variants": 161,
      "core": 112
     },
     {
@@ -1723,8 +1723,8 @@
      "logo": "https://images.pokemontcg.io/ex8/logo.png",
      "printedTotal": 107,
      "total": 108,
-     "variants": 217,
-     "core": 120
+     "variants": 219,
+     "core": 122
     },
     {
      "id": "ex7",
@@ -1747,8 +1747,8 @@
      "logo": "https://images.pokemontcg.io/ex6/logo.png",
      "printedTotal": 112,
      "total": 116,
-     "variants": 243,
-     "core": 134
+     "variants": 239,
+     "core": 130
     },
     {
      "id": "tk1a",
@@ -1783,7 +1783,7 @@
      "logo": "https://images.pokemontcg.io/ex5/logo.png",
      "printedTotal": 101,
      "total": 102,
-     "variants": 193,
+     "variants": 194,
      "core": 101
     },
     {
@@ -1849,8 +1849,8 @@
      "logo": "https://images.pokemontcg.io/ecard3/logo.png",
      "printedTotal": 144,
      "total": 182,
-     "variants": 494,
-     "core": 143
+     "variants": 499,
+     "core": 144
     },
     {
      "id": "ecard2",
@@ -2047,7 +2047,7 @@
      "logo": "https://images.pokemontcg.io/base6/logo.png",
      "printedTotal": 110,
      "total": 110,
-     "variants": 326,
+     "variants": 327,
      "core": 110
     },
     {
@@ -2227,7 +2227,7 @@
    ]
   }
  ],
- "generated": "2026-11-29T20:49:44.049Z",
+ "generated": "2026-12-06T20:51:27.571Z",
  "sets": 177,
- "mirrored": "2026-11-29T20:50:14.577Z"
+ "mirrored": "2026-12-06T20:52:00.301Z"
 }
