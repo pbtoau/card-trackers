@@ -1207,7 +1207,7 @@
      "logo": "https://images.pokemontcg.io/bw1/logo.png",
      "printedTotal": 114,
      "total": 115,
-     "variants": 219,
+     "variants": 220,
      "core": 114
     },
     {
@@ -1441,7 +1441,7 @@
      "logo": "https://images.pokemontcg.io/dp1/logo.png",
      "printedTotal": 130,
      "total": 130,
-     "variants": 252,
+     "variants": 253,
      "core": 130
     },
     {
@@ -1735,8 +1735,8 @@
      "logo": "https://images.pokemontcg.io/ex7/logo.png",
      "printedTotal": 109,
      "total": 111,
-     "variants": 219,
-     "core": 122
+     "variants": 221,
+     "core": 124
     },
     {
      "id": "ex6",
@@ -1747,8 +1747,8 @@
      "logo": "https://images.pokemontcg.io/ex6/logo.png",
      "printedTotal": 112,
      "total": 116,
-     "variants": 240,
-     "core": 132
+     "variants": 241,
+     "core": 133
     },
     {
      "id": "tk1a",
@@ -1849,7 +1849,7 @@
      "logo": "https://images.pokemontcg.io/ecard3/logo.png",
      "printedTotal": 144,
      "total": 182,
-     "variants": 496,
+     "variants": 497,
      "core": 143
     },
     {
@@ -1861,7 +1861,7 @@
      "logo": "https://images.pokemontcg.io/ecard2/logo.png",
      "printedTotal": 147,
      "total": 182,
-     "variants": 509,
+     "variants": 510,
      "core": 147
     },
     {
@@ -1873,7 +1873,7 @@
      "logo": "https://images.pokemontcg.io/ecard1/logo.png",
      "printedTotal": 165,
      "total": 165,
-     "variants": 489,
+     "variants": 490,
      "core": 165
     }
    ]
@@ -2047,7 +2047,7 @@
      "logo": "https://images.pokemontcg.io/base6/logo.png",
      "printedTotal": 110,
      "total": 110,
-     "variants": 328,
+     "variants": 330,
      "core": 110
     },
     {
@@ -2227,7 +2227,7 @@
    ]
   }
  ],
- "generated": "2026-12-20T17:29:12.861Z",
+ "generated": "2026-12-27T18:12:37.789Z",
  "sets": 177,
- "mirrored": "2026-12-20T17:29:46.006Z"
+ "mirrored": "2026-12-27T18:13:08.114Z"
 }
